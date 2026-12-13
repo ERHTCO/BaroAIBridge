@@ -84,3 +84,7 @@ acceptance.
 - Python 3.12
 - .NET / Barotrauma modding toolchain for rebuilding the C# client
 - Git is not required to compile the generated JSON
+
+## License
+
+MIT — see [`LICENSE`](LICENSE).
