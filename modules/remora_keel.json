@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "remora_keel",
+  "name": "Remora keel ballast tank",
+  "source": {
+    "submarineFile": "Remora.sub",
+    "hullIds": [
+      "881"
+    ]
+  },
+  "bounds": {
+    "x": 0,
+    "y": 360,
+    "width": 1408,
+    "height": 360
+  },
+  "sourceOrigin": {
+    "x": -1712,
+    "y": -632
+  },
+  "hulls": [
+    {
+      "id": "h881",
+      "rect": {
+        "x": 16,
+        "y": 344,
+        "width": 1376,
+        "height": 328
+      },
+      "roomName": "roomname.ballast"
+    }
+  ],
+  "structures": [
+    {
+      "id": "s32",
+      "prefab": "shella32deg",
+      "rect": {
+        "x": -59,
+        "y": 388,
+        "width": 160,
+        "height": 128
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s202",
+      "prefab": "FF_Wall_BP",
+      "rect": {
+        "x": 32,
+        "y": 296,
+        "width": 1360,
+        "height": 272
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s207",
+      "prefab": "shella0deg",
+      "rect": {
+        "x": 96,
+        "y": 390,
+        "width": 320,
+        "height": 96
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s292",
+      "prefab": "ff_y_wall",
+      "rect": {
+        "x": 1376,
+        "y": 320,
+        "width": 48,
+        "height": 368
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s570",
+      "prefab": "shella0deg",
+      "rect": {
+        "x": 608,
+        "y": 390,
+        "width": 1536,
+        "height": 96
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s624",
+      "prefab": "inwalllcapy2",
+      "rect": {
+        "x": 1376,
+        "y": 296,
+        "width": 48,
+        "height": 27
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s637",
+      "prefab": "decobarrier1",
+      "rect": {
+        "x": 656,
+        "y": 88,
+        "width": 224,
+        "height": 64
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s641",
+      "prefab": "largehorizontalback",
+      "rect": {
+        "x": 416,
+        "y": 360,
+        "width": 128,
+        "height": 64
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s739",
+      "prefab": "largehorizontalback",
+      "rect": {
+        "x": 160,
+        "y": 360,
+        "width": 128,
+        "height": 64
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s1242",
+      "prefab": "CableHolderHorizontal2",
+      "rect": {
+        "x": 512,
+        "y": 42,
+        "width": 368,
+        "height": 28
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s1412",
+      "prefab": "crackedwall3",
+      "rect": {
+        "x": 0,
+        "y": 128,
+        "width": 127,
+        "height": 95
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g216",
+      "rect": {
+        "x": 416,
+        "y": 360,
+        "width": 128,
+        "height": 32
+      },
+      "isHorizontal": false
+    },
+    {
+      "id": "g1353",
+      "rect": {
+        "x": 576,
+        "y": 352,
+        "width": 32,
+        "height": 16
+      },
+      "isHorizontal": false
+    }
+  ],
+  "items": [
+    {
+      "id": "i439",
+      "prefab": "emergencylight",
+      "sourceRect": {
+        "x": 747,
+        "y": 145,
+        "width": 48,
+        "height": 16
+      },
+      "position": {
+        "x": 771.0,
+        "y": 137.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i789",
+      "prefab": "emergencylight",
+      "sourceRect": {
+        "x": 455,
+        "y": 321,
+        "width": 48,
+        "height": 16
+      },
+      "position": {
+        "x": 479.0,
+        "y": 313.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i814",
+      "prefab": "pump",
+      "sourceRect": {
+        "x": 672,
+        "y": 114,
+        "width": 200,
+        "height": 96
+      },
+      "position": {
+        "x": 772.0,
+        "y": 66.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i558",
+      "prefab": "redwire",
+      "sourceRect": {
+        "x": 1180,
+        "y": 93,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 1201.0,
+        "y": 85.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    },
+    {
+      "id": "i831",
+      "prefab": "bluewire",
+      "sourceRect": {
+        "x": 362,
+        "y": 316,
+        "width": 48,
+        "height": 20
+      },
+      "position": {
+        "x": 386.0,
+        "y": 306.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    }
+  ],
+  "wires": [],
+  "waypoints": [
+    {
+      "id": "wp329",
+      "position": {
+        "x": 687.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp330",
+        "wp1135"
+      ]
+    },
+    {
+      "id": "wp330",
+      "position": {
+        "x": 787.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp329",
+        "wp331"
+      ]
+    },
+    {
+      "id": "wp331",
+      "position": {
+        "x": 887.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp330",
+        "wp332"
+      ]
+    },
+    {
+      "id": "wp332",
+      "position": {
+        "x": 987.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp331",
+        "wp333"
+      ]
+    },
+    {
+      "id": "wp333",
+      "position": {
+        "x": 1087.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp332",
+        "wp347"
+      ]
+    },
+    {
+      "id": "wp347",
+      "position": {
+        "x": 1187.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp333",
+        "wp348"
+      ]
+    },
+    {
+      "id": "wp348",
+      "position": {
+        "x": 1287.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp347"
+      ]
+    },
+    {
+      "id": "wp358",
+      "position": {
+        "x": 63.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp359"
+      ]
+    },
+    {
+      "id": "wp359",
+      "position": {
+        "x": 163.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp358",
+        "wp360"
+      ]
+    },
+    {
+      "id": "wp360",
+      "position": {
+        "x": 263.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp359",
+        "wp361"
+      ]
+    },
+    {
+      "id": "wp361",
+      "position": {
+        "x": 363.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp360",
+        "wp362"
+      ]
+    },
+    {
+      "id": "wp362",
+      "position": {
+        "x": 431.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp361",
+        "wp369",
+        "wp1129",
+        "wp1130"
+      ]
+    },
+    {
+      "id": "wp369",
+      "position": {
+        "x": 531.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp362",
+        "wp1129",
+        "wp1130",
+        "wp1135"
+      ]
+    },
+    {
+      "id": "wp1129",
+      "position": {
+        "x": 478.0,
+        "y": 69.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp1130",
+        "wp362",
+        "wp369"
+      ]
+    },
+    {
+      "id": "wp1130",
+      "position": {
+        "x": 478.0,
+        "y": 143.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp1129",
+        "wp362",
+        "wp369",
+        "wp1241"
+      ]
+    },
+    {
+      "id": "wp1135",
+      "position": {
+        "x": 627.0,
+        "y": 137.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp369",
+        "wp329"
+      ]
+    },
+    {
+      "id": "wp1241",
+      "position": {
+        "x": 476.0,
+        "y": 288.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp1130",
+        "wp1224"
+      ]
+    }
+  ],
+  "passagePorts": [
+    {
+      "id": "p_top",
+      "kind": "hatch",
+      "anchor": {
+        "x": 704.0,
+        "y": 344
+      },
+      "normal": "up",
+      "width": 128,
+      "gapId": null,
+      "doorId": null,
+      "ladderItemId": null,
+      "externalDockOnly": false,
+      "whenConnected": {
+        "keepWallOn": "from",
+        "removeIds": [
+          "s641"
+        ]
+      },
+      "whenSealed": {
+        "removeIds": [],
+        "addWalls": []
+      }
+    }
+  ],
+  "netPorts": [
+    {
+      "id": "net_cross_up",
+      "pins": [
+        {
+          "itemId": "i814",
+          "connection": "power_in",
+          "route": [
+            {
+              "x": 772.0,
+              "y": 66.0
+            }
+          ],
+          "exit": {
+            "x": 772.0,
+            "y": 344.0
+          },
+          "sourceWireId": "w558"
+        }
+      ],
+      "sourceWires": [
+        "w558"
+      ]
+    },
+    {
+      "id": "net_cross_right",
+      "pins": [
+        {
+          "itemId": "i814",
+          "connection": "set_targetlevel",
+          "route": [
+            {
+              "x": 772.0,
+              "y": 66.0
+            }
+          ],
+          "exit": {
+            "x": 1392.0,
+            "y": 66.0
+          },
+          "sourceWireId": "w831"
+        }
+      ],
+      "sourceWires": [
+        "w831"
+      ]
+    }
+  ],
+  "hullStyle": "remora",
+  "placementZone": "keel",
+  "metadata": {
+    "sourceSubmarine": "Remora.sub",
+    "assemblyRole": "ballast_keel",
+    "hullStyle": "remora",
+    "placementZone": "keel",
+    "hullIds": [
+      "881"
+    ]
+  }
+}

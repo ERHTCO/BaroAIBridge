@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "dugong_medbay",
+  "name": "Dugong medbay suitable for production/medical modules",
+  "source": {
+    "submarineFile": "Dugong.sub",
+    "hullIds": [
+      "385"
+    ]
+  },
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 480,
+    "height": 288
+  },
+  "sourceOrigin": {
+    "x": 896,
+    "y": 136
+  },
+  "hulls": [
+    {
+      "id": "h385",
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "width": 448,
+        "height": 256
+      },
+      "roomName": "roomname.medbay"
+    }
+  ],
+  "structures": [
+    {
+      "id": "s66",
+      "prefab": "shella0deg",
+      "rect": {
+        "x": -411,
+        "y": 62,
+        "width": 1019,
+        "height": 96
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s272",
+      "prefab": "labelsiconmedical",
+      "rect": {
+        "x": -60,
+        "y": -60,
+        "width": 64,
+        "height": 64
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.18
+    },
+    {
+      "id": "s332",
+      "prefab": "opbg_manageroffice3",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "width": 464,
+        "height": 288
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s367",
+      "prefab": "CableHolderHorizontal2",
+      "rect": {
+        "x": 16,
+        "y": -31,
+        "width": 432,
+        "height": 28
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g200",
+      "rect": {
+        "x": -9,
+        "y": -32,
+        "width": 34,
+        "height": 208
+      },
+      "isHorizontal": true
+    },
+    {
+      "id": "g297",
+      "rect": {
+        "x": 439,
+        "y": -32,
+        "width": 34,
+        "height": 208
+      },
+      "isHorizontal": true
+    }
+  ],
+  "items": [
+    {
+      "id": "i9",
+      "prefab": "dischargecoil",
+      "sourceRect": {
+        "x": 223,
+        "y": 77,
+        "width": 232,
+        "height": 38
+      },
+      "position": {
+        "x": 339.0,
+        "y": 58.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i197",
+      "prefab": "windoweddoorwbuttons",
+      "sourceRect": {
+        "x": -4,
+        "y": -32,
+        "width": 24,
+        "height": 208
+      },
+      "position": {
+        "x": 8.0,
+        "y": -136.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "g200"
+      ],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i294",
+      "prefab": "doorwbuttons",
+      "sourceRect": {
+        "x": 444,
+        "y": -32,
+        "width": 24,
+        "height": 208
+      },
+      "position": {
+        "x": 456.0,
+        "y": -136.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "g297"
+      ],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i333",
+      "prefab": "medcabinet",
+      "sourceRect": {
+        "x": 303,
+        "y": -71,
+        "width": 104,
+        "height": 173
+      },
+      "position": {
+        "x": 355.0,
+        "y": -157.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i335",
+      "prefab": "ladder",
+      "sourceRect": {
+        "x": 144,
+        "y": -112,
+        "width": 11,
+        "height": 416
+      },
+      "position": {
+        "x": 149.5,
+        "y": -320.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isLadder": true
+    },
+    {
+      "id": "i527",
+      "prefab": "redwire",
+      "sourceRect": {
+        "x": 365,
+        "y": 61,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 386.0,
+        "y": 53.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    },
+    {
+      "id": "i529",
+      "prefab": "redwire",
+      "sourceRect": {
+        "x": 385,
+        "y": 67,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 406.0,
+        "y": 59.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    },
+    {
+      "id": "i531",
+      "prefab": "bluewire",
+      "sourceRect": {
+        "x": 267,
+        "y": 54,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 288.0,
+        "y": 46.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    },
+    {
+      "id": "i532",
+      "prefab": "bluewire",
+      "sourceRect": {
+        "x": 298,
+        "y": 67,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 319.0,
+        "y": 59.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    }
+  ],
+  "wires": [],
+  "waypoints": [
+    {
+      "id": "wp752",
+      "position": {
+        "x": 13.0,
+        "y": 138.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp751",
+        "wp753"
+      ]
+    },
+    {
+      "id": "wp753",
+      "position": {
+        "x": 143.0,
+        "y": 138.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp754",
+        "wp752"
+      ]
+    },
+    {
+      "id": "wp754",
+      "position": {
+        "x": 227.0,
+        "y": 138.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp755",
+        "wp753"
+      ]
+    },
+    {
+      "id": "wp755",
+      "position": {
+        "x": 328.0,
+        "y": 147.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp754",
+        "wp756"
+      ]
+    },
+    {
+      "id": "wp756",
+      "position": {
+        "x": 394.0,
+        "y": 147.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp755",
+        "wp757"
+      ]
+    }
+  ],
+  "passagePorts": [
+    {
+      "id": "p_medbay_left",
+      "kind": "door",
+      "anchor": {
+        "x": 16,
+        "y": 72
+      },
+      "normal": "left",
+      "width": 208,
+      "gapId": "g200",
+      "doorId": "i197",
+      "ladderItemId": null,
+      "whenConnected": {
+        "keepWallOn": "from",
+        "removeIds": []
+      },
+      "whenSealed": {
+        "removeIds": [],
+        "addWalls": []
+      },
+      "externalDockOnly": false
+    },
+    {
+      "id": "p_medbay_right",
+      "kind": "door",
+      "anchor": {
+        "x": 464,
+        "y": 72
+      },
+      "normal": "right",
+      "width": 208,
+      "gapId": "g297",
+      "doorId": "i294",
+      "ladderItemId": null,
+      "whenConnected": {
+        "keepWallOn": "from",
+        "removeIds": []
+      },
+      "whenSealed": {
+        "removeIds": [],
+        "addWalls": []
+      },
+      "externalDockOnly": false
+    }
+  ],
+  "netPorts": [
+    {
+      "id": "net_cross_up",
+      "pins": [
+        {
+          "itemId": "i197",
+          "connection": "set_state",
+          "route": [
+            {
+              "x": 8.0,
+              "y": -136.0
+            }
+          ],
+          "exit": {
+            "x": 8.0,
+            "y": 16.0
+          },
+          "sourceWireId": "w202"
+        },
+        {
+          "itemId": "i294",
+          "connection": "set_state",
+          "route": [
+            {
+              "x": 456.0,
+              "y": -136.0
+            }
+          ],
+          "exit": {
+            "x": 456.0,
+            "y": 16.0
+          },
+          "sourceWireId": "w299"
+        }
+      ],
+      "sourceWires": [
+        "w202",
+        "w299"
+      ]
+    },
+    {
+      "id": "net_cross_left",
+      "pins": [
+        {
+          "itemId": "i9",
+          "connection": "power_in",
+          "route": [
+            {
+              "x": 339.0,
+              "y": 58.0
+            }
+          ],
+          "exit": {
+            "x": 16.0,
+            "y": 58.0
+          },
+          "sourceWireId": "w527"
+        },
+        {
+          "itemId": "i9",
+          "connection": "power_in",
+          "route": [
+            {
+              "x": 339.0,
+              "y": 58.0
+            }
+          ],
+          "exit": {
+            "x": 16.0,
+            "y": 58.0
+          },
+          "sourceWireId": "w529"
+        },
+        {
+          "itemId": "i9",
+          "connection": "trigger_in",
+          "route": [
+            {
+              "x": 339.0,
+              "y": 58.0
+            }
+          ],
+          "exit": {
+            "x": 16.0,
+            "y": 58.0
+          },
+          "sourceWireId": "w531"
+        },
+        {
+          "itemId": "i9",
+          "connection": "trigger_in",
+          "route": [
+            {
+              "x": 339.0,
+              "y": 58.0
+            }
+          ],
+          "exit": {
+            "x": 16.0,
+            "y": 58.0
+          },
+          "sourceWireId": "w532"
+        }
+      ],
+      "sourceWires": [
+        "w527",
+        "w529",
+        "w531",
+        "w532"
+      ]
+    }
+  ],
+  "metadata": {
+    "sourceSubmarine": "Dugong.sub",
+    "assemblyRole": "production_medical",
+    "hullIds": [
+      "385"
+    ],
+    "hullStyle": "dugong",
+    "placementZone": "midship"
+  },
+  "hullStyle": "dugong",
+  "placementZone": "midship"
+}

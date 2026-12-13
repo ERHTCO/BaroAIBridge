@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://baro-ai-bridge.local/schemas/module.schema.json",
+  "title": "BaroAIBridge extracted module",
+  "type": "object",
+  "required": ["schemaVersion", "moduleId", "name", "bounds", "hulls", "structures", "gaps", "items", "wires", "waypoints", "passagePorts", "netPorts"],
+  "additionalProperties": true,
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "moduleId": {"type": "string", "pattern": "^[A-Za-z0-9_]+$"},
+    "name": {"type": "string"},
+    "placementZone": {"enum": ["bow", "stern", "keel", "midship"]},
+    "hullStyle": {"type": "string"},
+    "source": {
+      "type": "object",
+      "required": ["submarineFile"],
+      "properties": {
+        "submarineFile": {"type": "string"},
+        "hullIds": {"type": "array", "items": {"type": "string"}},
+        "description": {"type": "string"}
+      }
+    },
+    "bounds": {
+      "type": "object",
+      "required": ["x", "y", "width", "height"],
+      "properties": {"x": {"type": "integer"}, "y": {"type": "integer"}, "width": {"type": "integer"}, "height": {"type": "integer"}}
+    },
+    "hulls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "rect", "roomName"],
+        "properties": {
+          "id": {"type": "string"},
+          "rect": {"$ref": "#/$defs/rect"},
+          "roomName": {"type": "string"}
+        }
+      }
+    },
+    "structures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "prefab", "rect"],
+        "properties": {
+          "id": {"type": "string"},
+          "prefab": {"type": "string"},
+          "rect": {"$ref": "#/$defs/rect"},
+          "flippedX": {"type": "boolean"},
+          "flippedY": {"type": "boolean"},
+          "scale": {"type": "number", "exclusiveMinimum": 0}
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "rect", "isHorizontal"],
+        "properties": {
+          "id": {"type": "string"},
+          "rect": {"$ref": "#/$defs/rect"},
+          "isHorizontal": {"type": "boolean"},
+          "linkedTo": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "prefab", "position"],
+        "properties": {
+          "id": {"type": "string"},
+          "prefab": {"type": "string"},
+          "position": {"$ref": "#/$defs/point"},
+          "sourceRect": {"$ref": "#/$defs/rect"},
+          "rotation": {"type": ["number", "null"]},
+          "flippedX": {"type": "boolean"},
+          "flippedY": {"type": "boolean"},
+          "scale": {"type": "number", "exclusiveMinimum": 0},
+          "linkedTo": {"type": "array", "items": {"type": "string"}},
+          "componentProperties": {"type": "object", "additionalProperties": {"type": ["boolean", "string", "number"]}}
+        }
+      }
+    },
+    "wires": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "from", "to"],
+        "properties": {
+          "id": {"type": "string"},
+          "prefab": {"type": "string"},
+          "from": {"$ref": "#/$defs/endpoint"},
+          "to": {"$ref": "#/$defs/endpoint"}
+        }
+      }
+    },
+    "waypoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "position"],
+        "properties": {
+          "id": {"type": "string"},
+          "position": {"$ref": "#/$defs/point"},
+          "spawnType": {"type": "string"},
+          "ladderItemId": {"type": ["string", "null"]},
+          "connections": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "passagePorts": {
+      "type": "array",
+      "items": {"$ref": "assembly_plan.schema.json#/$defs/passagePort"}
+    },
+    "netPorts": {
+      "type": "array",
+      "items": {"$ref": "assembly_plan.schema.json#/$defs/netPort"}
+    },
+    "metadata": {"type": "object", "additionalProperties": true}
+  },
+  "$defs": {
+    "point": {
+      "type": "object",
+      "required": ["x", "y"],
+      "properties": {"x": {"type": "number"}, "y": {"type": "number"}}
+    },
+    "rect": {
+      "type": "object",
+      "required": ["x", "y", "width", "height"],
+      "properties": {
+        "x": {"type": "number"},
+        "y": {"type": "number"},
+        "width": {"type": "number"},
+        "height": {"type": "number"}
+      }
+    },
+    "endpoint": {
+      "type": "object",
+      "required": ["itemId", "connection"],
+      "properties": {"itemId": {"type": "string"}, "connection": {"type": "string"}}
+    }
+  }
+}

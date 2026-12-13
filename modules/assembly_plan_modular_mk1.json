@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "name": "Modular_Mk1",
+  "allowMixedHullStyle": false,
+  "modules": [
+    {
+      "instanceId": "stern",
+      "module": "modules/remora_stern_cap.json",
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "instanceId": "engine",
+      "module": "modules/remora_engine.json"
+    },
+    {
+      "instanceId": "reactor",
+      "module": "modules/remora_reactor.json"
+    },
+    {
+      "instanceId": "gunnery",
+      "module": "modules/remora_gunnery.json",
+      "mirrorX": true
+    },
+    {
+      "instanceId": "command",
+      "module": "modules/remora_command.json"
+    },
+    {
+      "instanceId": "airlock",
+      "module": "modules/remora_airlock.json"
+    },
+    {
+      "instanceId": "production",
+      "module": "modules/remora_production.json"
+    },
+    {
+      "instanceId": "bow",
+      "module": "modules/remora_bow_cap.json"
+    },
+    {
+      "instanceId": "keel",
+      "module": "modules/remora_keel.json"
+    }
+  ],
+  "connections": [
+    {
+      "fromModule": "stern",
+      "fromPort": "p_right",
+      "toModule": "engine",
+      "toPort": "p_left"
+    },
+    {
+      "fromModule": "engine",
+      "fromPort": "p_right",
+      "toModule": "reactor",
+      "toPort": "p_left"
+    },
+    {
+      "fromModule": "reactor",
+      "fromPort": "p_right",
+      "toModule": "gunnery",
+      "toPort": "p_right"
+    },
+    {
+      "fromModule": "gunnery",
+      "fromPort": "p_left",
+      "toModule": "command",
+      "toPort": "p_left"
+    },
+    {
+      "fromModule": "command",
+      "fromPort": "p_right",
+      "toModule": "airlock",
+      "toPort": "p_left"
+    },
+    {
+      "fromModule": "airlock",
+      "fromPort": "p_right",
+      "toModule": "production",
+      "toPort": "p_left"
+    },
+    {
+      "fromModule": "production",
+      "fromPort": "p_right",
+      "toModule": "bow",
+      "toPort": "p_left"
+    },
+    {
+      "fromModule": "gunnery",
+      "fromPort": "p_keel_bottom",
+      "toModule": "keel",
+      "toPort": "p_top"
+    }
+  ],
+  "netConnections": [
+    {
+      "fromModule": "engine",
+      "fromPort": "net_cross_right",
+      "fromPin": "i549",
+      "fromConnection": "power",
+      "toModule": "reactor",
+      "toPort": "net_cross_left",
+      "toPin": "i452",
+      "toConnection": "power"
+    },
+    {
+      "fromModule": "reactor",
+      "fromPort": "net_cross_right",
+      "fromPin": "i505",
+      "fromConnection": "power",
+      "toModule": "gunnery",
+      "toPort": "net_cross_left",
+      "toPin": "i1359",
+      "toConnection": "power_in"
+    },
+    {
+      "fromModule": "reactor",
+      "fromPort": "net_cross_right",
+      "fromPin": "i505",
+      "fromConnection": "power",
+      "toModule": "engine",
+      "toPort": "net_turret_grid",
+      "toPin": "i364",
+      "toConnection": "power_in"
+    },
+    {
+      "fromModule": "reactor",
+      "fromPort": "net_cross_right",
+      "fromPin": "i497",
+      "fromConnection": "power",
+      "toModule": "command",
+      "toPort": "net_cross_left",
+      "toPin": "i227",
+      "toConnection": "power_in"
+    },
+    {
+      "fromModule": "reactor",
+      "fromPort": "net_cross_right",
+      "fromPin": "i497",
+      "fromConnection": "power",
+      "toModule": "keel",
+      "toPort": "net_cross_up",
+      "toPin": "i814",
+      "toConnection": "power_in"
+    },
+    {
+      "fromModule": "engine",
+      "fromPort": "net_cross_right",
+      "fromPin": "i525",
+      "fromConnection": "power_out",
+      "toModule": "production",
+      "toPort": "net_cross_left",
+      "toPin": "i100",
+      "toConnection": "power_in"
+    },
+    {
+      "fromModule": "engine",
+      "fromPort": "net_cross_right",
+      "fromPin": "i525",
+      "fromConnection": "power_out",
+      "toModule": "production",
+      "toPort": "net_cross_left",
+      "toPin": "i101",
+      "toConnection": "power_in"
+    },
+    {
+      "fromModule": "reactor",
+      "fromPort": "net_cross_right",
+      "fromPin": "i497",
+      "fromConnection": "power",
+      "toModule": "airlock",
+      "toPort": "net_cross_right",
+      "toPin": "i342",
+      "toConnection": "power_in"
+    }
+  ]
+}

@@ -1,0 +1,4796 @@
+{
+  "generatedBy": "tools/mine_vanilla_subs.py",
+  "gameDir": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\Barotrauma",
+  "submarineDirectory": "D:\\Program Files (x86)\\Steam\\steamapps\\common\\Barotrauma\\Content\\Submarines",
+  "scannedSubmarines": [
+    "Azimuth.sub",
+    "Barsuk.sub",
+    "Berilia.sub",
+    "Camel.sub",
+    "Dugong.sub",
+    "Hemulen.sub",
+    "Herja.sub",
+    "Humpback.sub",
+    "Kastrull.sub",
+    "KastrullDrone.sub",
+    "Mule.sub",
+    "Orca.sub",
+    "Orca2.sub",
+    "PowerTestSub.sub",
+    "R-29.sub",
+    "Remora.sub",
+    "RemoraDrone.sub",
+    "Selkie.sub",
+    "Typhon.sub",
+    "Typhon2.sub",
+    "Venture.sub",
+    "Wallaby.sub",
+    "Winterhalter.sub"
+  ],
+  "submarineCount": 23,
+  "catalog": "C:\\Users\\yjl\\Documents\\BarotraumaMods\\BaroAIBridge\\compiler\\vanilla_catalog.json",
+  "doorUsage": {
+    "doorClassCounts": {
+      "ductblock": 134,
+      "doorwbuttons": 114,
+      "hatchwbuttons": 109,
+      "windoweddoorwbuttons": 69,
+      "dockinghatch": 34,
+      "hatch": 32,
+      "door": 13,
+      "windoweddoor": 2
+    },
+    "doorClassTotal": 507,
+    "verticalDoorCounts": {
+      "door": 13,
+      "doorwbuttons": 114,
+      "windoweddoor": 2,
+      "windoweddoorwbuttons": 69
+    },
+    "verticalDoorButtons": 183,
+    "verticalDoorTotal": 198,
+    "doorwbuttonsRatio": 0.9242424242424242,
+    "hatchCounts": {
+      "hatch": 32,
+      "hatchwbuttons": 109
+    },
+    "hatchButtons": 109,
+    "hatchTotal": 141,
+    "hatchwbuttonsRatio": 0.7730496453900709,
+    "dockingHatchCount": 34,
+    "ductblockCount": 134
+  },
+  "hatchPlatform": {
+    "horizontalHatches": 141,
+    "withPlatform": 110,
+    "withPlatformRatio": 0.7801418439716312,
+    "withoutExactPlatform": 19,
+    "widthDistribution": {
+      "128": 110
+    },
+    "heightDistribution": {
+      "27": 95,
+      "26": 15
+    },
+    "offsetXDistribution": {
+      "0": 107,
+      "1": 2,
+      "3": 1
+    },
+    "offsetYDistribution": {
+      "-1": 83,
+      "0": 23,
+      "2": 1,
+      "3": 1,
+      "-3": 1,
+      "-4": 1
+    },
+    "recommended": {
+      "prefab": "platform",
+      "width": 128,
+      "height": 27,
+      "offsetX": 0,
+      "offsetY": -1
+    },
+    "samples": [
+      {
+        "sub": "Azimuth.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -224,
+          447,
+          128,
+          49
+        ],
+        "platformRect": [
+          -224,
+          446,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Azimuth.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          480,
+          136,
+          128,
+          49
+        ],
+        "platformRect": [
+          480,
+          135,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Azimuth.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          480,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          480,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Azimuth.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1152,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          1152,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Azimuth.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -400,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          -400,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Azimuth.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1280,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1280,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Barsuk.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -224,
+          88,
+          128,
+          49
+        ],
+        "platformRect": [
+          -224,
+          87,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Barsuk.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -224,
+          -168,
+          128,
+          49
+        ],
+        "platformRect": [
+          -224,
+          -169,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Barsuk.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          640,
+          -168,
+          128,
+          49
+        ],
+        "platformRect": [
+          640,
+          -169,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Barsuk.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -225,
+          403,
+          128,
+          49
+        ],
+        "platformRect": [
+          -224,
+          405,
+          128,
+          27
+        ],
+        "relative": [
+          1,
+          2,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Berilia.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1232,
+          -248,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1232,
+          -248,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Berilia.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -2416,
+          40,
+          128,
+          49
+        ],
+        "platformRect": [
+          -2416,
+          40,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Berilia.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -2416,
+          328,
+          128,
+          49
+        ],
+        "platformRect": [
+          -2416,
+          328,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Berilia.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1232,
+          40,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1232,
+          40,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Camel.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -688,
+          392,
+          128,
+          49
+        ],
+        "platformRect": [
+          -688,
+          391,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Camel.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          464,
+          749,
+          128,
+          49
+        ],
+        "platformRect": [
+          464,
+          748,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Camel.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          464,
+          40,
+          128,
+          49
+        ],
+        "platformRect": [
+          464,
+          39,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Camel.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1568,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1568,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Camel.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          464,
+          392,
+          128,
+          49
+        ],
+        "platformRect": [
+          464,
+          391,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Camel.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          464,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          464,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Camel.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1584,
+          40,
+          128,
+          49
+        ],
+        "platformRect": [
+          1584,
+          39,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Dugong.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          144,
+          152,
+          128,
+          49
+        ],
+        "platformRect": [
+          144,
+          151,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Dugong.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          320,
+          -104,
+          128,
+          49
+        ],
+        "platformRect": [
+          320,
+          -105,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Dugong.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -320,
+          431,
+          128,
+          49
+        ],
+        "platformRect": [
+          -320,
+          430,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Dugong.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1200,
+          -104,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1200,
+          -105,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Dugong.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          976,
+          -104,
+          128,
+          49
+        ],
+        "platformRect": [
+          976,
+          -105,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Dugong.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1568,
+          -104,
+          128,
+          49
+        ],
+        "platformRect": [
+          1568,
+          -105,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Herja.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1168,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          1168,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Herja.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          528,
+          40,
+          128,
+          49
+        ],
+        "platformRect": [
+          528,
+          39,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Herja.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -400,
+          40,
+          128,
+          49
+        ],
+        "platformRect": [
+          -400,
+          39,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Herja.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -400,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          -400,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Herja.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1216,
+          296,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1216,
+          295,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Herja.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -1216,
+          638,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1216,
+          637,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Humpback.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1376,
+          -72,
+          128,
+          49
+        ],
+        "platformRect": [
+          1376,
+          -73,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Humpback.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1776,
+          -72,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1776,
+          -73,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Humpback.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          560,
+          486,
+          128,
+          49
+        ],
+        "platformRect": [
+          560,
+          485,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Humpback.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          560,
+          184,
+          128,
+          49
+        ],
+        "platformRect": [
+          560,
+          183,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Humpback.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1200,
+          -327,
+          128,
+          49
+        ],
+        "platformRect": [
+          1200,
+          -328,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Kastrull.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1664,
+          64,
+          128,
+          49
+        ],
+        "platformRect": [
+          1664,
+          64,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Kastrull.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          656,
+          320,
+          128,
+          49
+        ],
+        "platformRect": [
+          656,
+          320,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Kastrull.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1984,
+          64,
+          128,
+          49
+        ],
+        "platformRect": [
+          1984,
+          64,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Kastrull.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          672,
+          64,
+          128,
+          49
+        ],
+        "platformRect": [
+          672,
+          64,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Kastrull.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -1232,
+          -563,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1232,
+          -560,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          3,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Mule.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -144,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          -144,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Mule.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -144,
+          136,
+          128,
+          49
+        ],
+        "platformRect": [
+          -144,
+          135,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Mule.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -144,
+          408,
+          128,
+          49
+        ],
+        "platformRect": [
+          -144,
+          407,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -560,
+          -488,
+          128,
+          49
+        ],
+        "platformRect": [
+          -560,
+          -489,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -560,
+          -248,
+          128,
+          49
+        ],
+        "platformRect": [
+          -560,
+          -249,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          256,
+          540,
+          128,
+          49
+        ],
+        "platformRect": [
+          256,
+          539,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          496,
+          540,
+          128,
+          49
+        ],
+        "platformRect": [
+          496,
+          539,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          752,
+          264,
+          128,
+          49
+        ],
+        "platformRect": [
+          752,
+          263,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -224,
+          8,
+          128,
+          49
+        ],
+        "platformRect": [
+          -224,
+          7,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -224,
+          -248,
+          128,
+          49
+        ],
+        "platformRect": [
+          -224,
+          -249,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          208,
+          8,
+          128,
+          49
+        ],
+        "platformRect": [
+          208,
+          7,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          752,
+          8,
+          128,
+          49
+        ],
+        "platformRect": [
+          752,
+          7,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          752,
+          -248,
+          128,
+          49
+        ],
+        "platformRect": [
+          752,
+          -249,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1184,
+          -248,
+          128,
+          49
+        ],
+        "platformRect": [
+          1184,
+          -249,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -880,
+          -248,
+          128,
+          49
+        ],
+        "platformRect": [
+          -880,
+          -249,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          928,
+          296,
+          128,
+          49
+        ],
+        "platformRect": [
+          928,
+          295,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          448,
+          575,
+          128,
+          49
+        ],
+        "platformRect": [
+          448,
+          574,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          240,
+          575,
+          128,
+          49
+        ],
+        "platformRect": [
+          240,
+          574,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          928,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          928,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          432,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          432,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          0,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          0,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -288,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          -288,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -288,
+          -526,
+          128,
+          49
+        ],
+        "platformRect": [
+          -288,
+          -527,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1232,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          1232,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Orca2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1040,
+          -216,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1040,
+          -217,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "R-29.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1808,
+          -192,
+          128,
+          49
+        ],
+        "platformRect": [
+          1808,
+          -192,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "R-29.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -624,
+          -192,
+          128,
+          49
+        ],
+        "platformRect": [
+          -624,
+          -192,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "R-29.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          2112,
+          -192,
+          128,
+          49
+        ],
+        "platformRect": [
+          2112,
+          -192,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "R-29.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -624,
+          64,
+          128,
+          49
+        ],
+        "platformRect": [
+          -624,
+          64,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "R-29.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -624,
+          320,
+          128,
+          49
+        ],
+        "platformRect": [
+          -624,
+          320,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "R-29.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          2112,
+          64,
+          128,
+          49
+        ],
+        "platformRect": [
+          2112,
+          64,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "R-29.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          1808,
+          -595,
+          128,
+          49
+        ],
+        "platformRect": [
+          1808,
+          -598,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -3,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Remora.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          432,
+          -112,
+          128,
+          49
+        ],
+        "platformRect": [
+          432,
+          -112,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Remora.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1296,
+          -112,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1293,
+          -112,
+          128,
+          26
+        ],
+        "relative": [
+          3,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Remora.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -496,
+          368,
+          128,
+          49
+        ],
+        "platformRect": [
+          -496,
+          368,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Remora.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          432,
+          368,
+          128,
+          49
+        ],
+        "platformRect": [
+          432,
+          368,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Remora.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -944,
+          368,
+          128,
+          49
+        ],
+        "platformRect": [
+          -944,
+          367,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          944,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          944,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1520,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          1520,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          1520,
+          168,
+          128,
+          49
+        ],
+        "platformRect": [
+          1520,
+          167,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          944,
+          424,
+          128,
+          49
+        ],
+        "platformRect": [
+          944,
+          423,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          336,
+          424,
+          128,
+          49
+        ],
+        "platformRect": [
+          336,
+          423,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          336,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          336,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -736,
+          -632,
+          128,
+          49
+        ],
+        "platformRect": [
+          -736,
+          -633,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          32,
+          168,
+          128,
+          49
+        ],
+        "platformRect": [
+          32,
+          167,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          336,
+          693,
+          128,
+          49
+        ],
+        "platformRect": [
+          336,
+          692,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -736,
+          168,
+          128,
+          49
+        ],
+        "platformRect": [
+          -736,
+          167,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -736,
+          -376,
+          128,
+          49
+        ],
+        "platformRect": [
+          -736,
+          -377,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1520,
+          -120,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1520,
+          -121,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -1344,
+          -376,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1344,
+          -377,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          944,
+          -376,
+          128,
+          49
+        ],
+        "platformRect": [
+          944,
+          -377,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          336,
+          -376,
+          128,
+          49
+        ],
+        "platformRect": [
+          336,
+          -377,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          704,
+          -376,
+          128,
+          49
+        ],
+        "platformRect": [
+          704,
+          -377,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -192,
+          -376,
+          128,
+          49
+        ],
+        "platformRect": [
+          -192,
+          -377,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          400,
+          -128,
+          128,
+          49
+        ],
+        "platformRect": [
+          400,
+          -128,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -160,
+          -384,
+          128,
+          49
+        ],
+        "platformRect": [
+          -160,
+          -384,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          944,
+          -384,
+          128,
+          49
+        ],
+        "platformRect": [
+          944,
+          -384,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon2.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          400,
+          -384,
+          128,
+          49
+        ],
+        "platformRect": [
+          400,
+          -384,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Typhon2.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -1191,
+          -689,
+          128,
+          49
+        ],
+        "platformRect": [
+          -1190,
+          -690,
+          128,
+          26
+        ],
+        "relative": [
+          1,
+          -1,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Venture.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -240,
+          80,
+          128,
+          49
+        ],
+        "platformRect": [
+          -240,
+          76,
+          128,
+          26
+        ],
+        "relative": [
+          0,
+          -4,
+          128,
+          26
+        ]
+      },
+      {
+        "sub": "Wallaby.sub",
+        "hatch": "hatch",
+        "hatchRect": [
+          -208,
+          559,
+          128,
+          49
+        ],
+        "platformRect": [
+          -208,
+          558,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Wallaby.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          608,
+          -40,
+          128,
+          49
+        ],
+        "platformRect": [
+          608,
+          -41,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Wallaby.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          608,
+          216,
+          128,
+          49
+        ],
+        "platformRect": [
+          608,
+          215,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Wallaby.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          96,
+          -40,
+          128,
+          49
+        ],
+        "platformRect": [
+          96,
+          -41,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Wallaby.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -800,
+          216,
+          128,
+          49
+        ],
+        "platformRect": [
+          -800,
+          215,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Wallaby.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -800,
+          -40,
+          128,
+          49
+        ],
+        "platformRect": [
+          -800,
+          -41,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          -1,
+          128,
+          27
+        ]
+      },
+      {
+        "sub": "Winterhalter.sub",
+        "hatch": "hatchwbuttons",
+        "hatchRect": [
+          -112,
+          -88,
+          128,
+          49
+        ],
+        "platformRect": [
+          -112,
+          -88,
+          128,
+          27
+        ],
+        "relative": [
+          0,
+          0,
+          128,
+          27
+        ]
+      }
+    ]
+  },
+  "lighting": {
+    "lightPrefabCounts": {
+      "emergencylight": 347,
+      "lightcomponent90": 283,
+      "lightcomponent": 53,
+      "lighthalogenmm02": 43,
+      "lamp": 39,
+      "lightleds01": 33,
+      "lightfluorescentm04": 32,
+      "lightfluorescentl02": 30,
+      "lightfluorescentl01": 26,
+      "searchlight": 25,
+      "lightcomponentround": 22,
+      "lightfluorescentm01": 21,
+      "lightfluorescentm02": 16,
+      "lightfluorescentm03": 8,
+      "lighthalogenmm01": 5,
+      "neonlightwire1": 4,
+      "neonlight0": 2,
+      "op_lightbox1": 1,
+      "neonlightc": 1,
+      "neonlightm": 1,
+      "neonlightl": 1,
+      "op_workbenchlamp": 1,
+      "neonlightwire3": 1,
+      "neonlightwire4": 1,
+      "opdeco_surgicallights": 1
+    },
+    "totalLights": 997,
+    "perSubmarineLightCount": {
+      "Azimuth.sub": 44,
+      "Barsuk.sub": 14,
+      "Berilia.sub": 95,
+      "Camel.sub": 64,
+      "Dugong.sub": 37,
+      "Hemulen.sub": 25,
+      "Herja.sub": 56,
+      "Humpback.sub": 40,
+      "Kastrull.sub": 57,
+      "KastrullDrone.sub": 6,
+      "Mule.sub": 33,
+      "Orca.sub": 48,
+      "Orca2.sub": 55,
+      "PowerTestSub.sub": 17,
+      "R-29.sub": 68,
+      "Remora.sub": 54,
+      "RemoraDrone.sub": 6,
+      "Selkie.sub": 18,
+      "Typhon.sub": 68,
+      "Typhon2.sub": 59,
+      "Venture.sub": 24,
+      "Wallaby.sub": 30,
+      "Winterhalter.sub": 79
+    },
+    "lightSpacing": {
+      "median": 182.5,
+      "q1": 86.75,
+      "q3": 320.0,
+      "samples": 360,
+      "recommendedGridSpacing": 176
+    },
+    "lampSpacing": {
+      "median": 237.0,
+      "q1": 32.0,
+      "q3": 666.5,
+      "samples": 30,
+      "recommendedGridSpacing": 240
+    },
+    "lightGapsBySubmarine": {
+      "Azimuth.sub": 199.0,
+      "Barsuk.sub": 247.5,
+      "Berilia.sub": 217.0,
+      "Camel.sub": 144.25,
+      "Dugong.sub": 124.0,
+      "Hemulen.sub": 284.5,
+      "Herja.sub": 204.5,
+      "Humpback.sub": 225.5,
+      "Kastrull.sub": 432.0,
+      "KastrullDrone.sub": null,
+      "Mule.sub": 186.0,
+      "Orca.sub": 202.0,
+      "Orca2.sub": 138.0,
+      "PowerTestSub.sub": 32.0,
+      "R-29.sub": 139.5,
+      "Remora.sub": 161.75,
+      "RemoraDrone.sub": 437.0,
+      "Selkie.sub": 2.0,
+      "Typhon.sub": 161.5,
+      "Typhon2.sub": 201.0,
+      "Venture.sub": 266.5,
+      "Wallaby.sub": 216.0,
+      "Winterhalter.sub": 156.25
+    }
+  },
+  "survival": {
+    "extinguisher": {
+      "total": 41,
+      "identifiers": {
+        "roomname.subcenter": 3,
+        "roomname.reactorroom": 8,
+        "roomname.gunnerycompartment": 3,
+        "roomname.junctioncompartment": 2,
+        "RoomName.EngineRoom": 2,
+        "RoomName.SubCenter": 1,
+        "RoomName.ReactorRoom": 3,
+        "roomname.lounge": 1,
+        "RoomName.CommandRoom": 1,
+        "roomname.engineering": 3,
+        "roomname.cargo": 2,
+        "roomname.centralaccesspassage": 2,
+        "roomname.dockingport": 1,
+        "roomname.subtopcenter": 1,
+        "roomname.commandroom": 1,
+        "roomname.subcenterright": 1,
+        "roomname.electrical": 2,
+        "roomname.oxygengenerator": 1,
+        "roomname.engineroom": 1,
+        "RoomName.SubTopCenter": 1,
+        "roomname.centralaccessshaft": 1
+      },
+      "hullRoomCounts": {
+        "roomname.subcenter": 3,
+        "reactor": 11,
+        "roomname.gunnerycompartment": 3,
+        "roomname.junctioncompartment": 2,
+        "engine": 6,
+        "RoomName.SubCenter": 1,
+        "roomname.lounge": 1,
+        "command": 2,
+        "roomname.cargo": 2,
+        "roomname.centralaccesspassage": 2,
+        "roomname.dockingport": 1,
+        "roomname.subtopcenter": 1,
+        "roomname.subcenterright": 1,
+        "roomname.electrical": 2,
+        "roomname.oxygengenerator": 1,
+        "RoomName.SubTopCenter": 1,
+        "roomname.centralaccessshaft": 1
+      },
+      "perSubmarineMedian": 2.0
+    },
+    "divingsuitlocker": {
+      "total": 127,
+      "hullRoomCounts": {
+        "docking": 28,
+        "RoomName.SubCenter": 12,
+        "airlock": 52,
+        "roomname.engineering": 3,
+        "roomname.subbottomcenter": 5,
+        "roomname.subcenter": 3,
+        "roomname.oxygengenerator": 2,
+        "roomname.centralaccesspassage": 4,
+        "roomname.subcenterleft": 4,
+        "roomname.cargo": 6,
+        "RoomName.SubTopCenter": 3,
+        "roomname.commandroom": 2,
+        "RoomName.CommandRoom": 3
+      }
+    },
+    "ammoContainers": {
+      "total": 97,
+      "identifiers": {
+        "coilgunammoshelf": 48,
+        "coilgunammobox": 36,
+        "chaingunammobox": 7,
+        "flakcannonammobox": 4,
+        "pulselaserammobox": 2
+      },
+      "coilgunAmmo": {
+        "coilgunammoshelf": 48,
+        "coilgunammobox": 36
+      },
+      "coilgunLoaders": 31,
+      "ammoPerLoader": 2.7096774193548385
+    },
+    "topItemIdentifiers": {
+      "bluewire": 2315,
+      "redwire": 1232,
+      "emergencylight": 347,
+      "lightcomponent90": 283,
+      "motiondetector": 246,
+      "waterdetector": 241,
+      "andcomponent": 240,
+      "junctionbox": 211,
+      "notcomponent": 206,
+      "vent": 193,
+      "orcomponent": 173,
+      "delaycomponent": 156,
+      "textdisplay": 147,
+      "rustwalldecal2": 144,
+      "relaycomponent": 142,
+      "ductblock": 134,
+      "divingsuitlocker": 127,
+      "orangewire": 125,
+      "ladder": 122,
+      "oxygentankshelf2": 122,
+      "doorwbuttons": 114,
+      "hatchwbuttons": 109,
+      "smallpump": 93,
+      "label": 92,
+      "suppliescabinet": 86,
+      "windoweddoorwbuttons": 69,
+      "railgunshell": 68,
+      "mediumsteelcabinet": 63,
+      "periscope": 59,
+      "lightcomponent": 53,
+      "button": 51,
+      "signalcheckcomponent": 50,
+      "steelcabinet": 48,
+      "battery": 48,
+      "coilgunammoshelf": 48,
+      "lighthalogenmm02": 43,
+      "extinguisherbracket": 41,
+      "extinguisher": 41,
+      "rustitemdecal2": 40,
+      "lamp": 39,
+      "pump": 38,
+      "crateshelf": 37,
+      "loosevent": 37,
+      "coilgunammobox": 36,
+      "dockinghatch": 34,
+      "supercapacitor": 34,
+      "lightleds01": 33,
+      "wificomponent": 33,
+      "hatch": 32,
+      "lightfluorescentm04": 32,
+      "coilgunloader": 31,
+      "blackwire": 31,
+      "lightfluorescentl02": 30,
+      "addercomponent": 29,
+      "memorycomponent": 28,
+      "lightfluorescentl01": 26,
+      "opdeco_bunkbeds": 26,
+      "searchlight": 25,
+      "coilgun": 25,
+      "circuitbox": 25,
+      "rustitemdecal16": 23,
+      "lightcomponentround": 22,
+      "mediumwindowedsteelcabinet": 21,
+      "lightfluorescentm01": 21,
+      "statusmonitor": 20,
+      "reactor1": 19,
+      "medcabinet": 18,
+      "securesteelcabinet": 18,
+      "fuelrod": 18,
+      "blankloader": 17,
+      "navterminal": 17,
+      "toxcabinet": 17,
+      "blankperiscope": 17,
+      "railgunshellrack": 17,
+      "alarmbuzzer": 17,
+      "smokedetector": 17,
+      "turrethardpoint": 16,
+      "loosepanel": 16,
+      "lightfluorescentm02": 16,
+      "oxygenerator": 15
+    }
+  },
+  "outerArmor": {
+    "topStructureIdentifiers": {
+      "inwalllcaph1": 445,
+      "ff_x_wall": 313,
+      "platform": 279,
+      "inwalllcaph2": 201,
+      "CableHolderVertical": 194,
+      "FF_Wall_BP": 171,
+      "shella0deg": 156,
+      "ff_y_wall": 153,
+      "smallhorizontalback": 139,
+      "largehorizontalback": 125,
+      "CableHolderHorizontal2": 123,
+      "decowire3": 117,
+      "decobarrier1": 109,
+      "sshella17a": 108,
+      "decowire11": 106,
+      "ventlargepipebenda1": 103,
+      "CableHolderHorizontal": 92,
+      "bwbc": 89,
+      "y_wallwpipes": 87,
+      "ventpipea2": 81,
+      "decowire4": 77,
+      "decowire13": 75,
+      "shellaboard90dega": 73,
+      "ventpipea290deg": 73,
+      "decowire2": 69,
+      "CableHolderVertical 2": 67,
+      "opdeco_supportbeam_horizontal": 67,
+      "inwalllcapy2": 63,
+      "decopanel4": 63,
+      "decocolumn2": 62,
+      "largeplatform": 58,
+      "opdeco_supportbeam_vertical": 58,
+      "labelsarrowhorizontalb": 56,
+      "inwalllcaph3": 55,
+      "finabelt01": 49,
+      "smallverticalback": 46,
+      "ventductlongb2": 42,
+      "FF_Wall_C3": 42,
+      "shellacap0degb": 42,
+      "largeverticalback": 41,
+      "shella90deg": 39,
+      "FF_Wall_D2": 38,
+      "opbg_generic6": 38,
+      "decowire1": 37,
+      "ventductbendb1": 36,
+      "decowire15": 36,
+      "bgpanels": 36,
+      "opdeco_boxes1": 35,
+      "finapatch01": 35,
+      "opdeco_crane": 35,
+      "opbg_services1": 32,
+      "opdeco_boxes2": 32,
+      "roughbgwall": 32,
+      "opdeco_box3": 30,
+      "finadeco10": 30,
+      "inwallltiev2": 30,
+      "sshella05": 30,
+      "shellacap0dega": 29,
+      "opdeco_box5": 28,
+      "decowire7": 28,
+      "finawingpart65": 25,
+      "sshella02": 25,
+      "finabelt03": 24,
+      "shella32deg": 24,
+      "smallverticalback2": 24,
+      "FF_Wall_E": 24,
+      "sshella07": 24,
+      "largeverticalback2": 24,
+      "FF_Wall_C2": 23,
+      "decowire9": 23,
+      "opdeco_box2": 23,
+      "Metal_Wall_2": 23,
+      "decobarrier2": 22,
+      "frontpulley": 22,
+      "FF_Wall_C1": 21,
+      "ventductb290deg": 21,
+      "ventconnectora3": 21,
+      "inwallltieh2": 21,
+      "Shella60deg": 20,
+      "inwallltiev3": 20
+    },
+    "armourCandidates": [
+      {
+        "identifier": "shella0deg",
+        "count": 156,
+        "width": 512,
+        "height": 96,
+        "scale": 1.0,
+        "renderWidth": 512,
+        "renderHeight": 96
+      },
+      {
+        "identifier": "sshella17a",
+        "count": 108,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellaboard90dega",
+        "count": 73,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabelt01",
+        "count": 49,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellacap0degb",
+        "count": 42,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella90deg",
+        "count": 39,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finapatch01",
+        "count": 35,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco10",
+        "count": 30,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella05",
+        "count": 30,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellacap0dega",
+        "count": 29,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart65",
+        "count": 25,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella02",
+        "count": 25,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabelt03",
+        "count": 24,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella32deg",
+        "count": 24,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella07",
+        "count": 24,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "Shella60deg",
+        "count": 20,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finapatch05",
+        "count": 20,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella04deg",
+        "count": 19,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella45degc",
+        "count": 19,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellaboard0dega",
+        "count": 18,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella17c",
+        "count": 17,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyinside16",
+        "count": 16,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart28",
+        "count": 16,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart29",
+        "count": 16,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella24",
+        "count": 16,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella25",
+        "count": 15,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "Shella18deg",
+        "count": 14,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart63",
+        "count": 14,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella14adeg",
+        "count": 14,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellagromitb",
+        "count": 14,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner01",
+        "count": 13,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella10",
+        "count": 13,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabelt04",
+        "count": 12,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyedge04",
+        "count": 12,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner13",
+        "count": 12,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella38",
+        "count": 12,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart64",
+        "count": 11,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "ShellA17deg",
+        "count": 10,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella14degb",
+        "count": 10,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinc",
+        "count": 10,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfind2p2",
+        "count": 10,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner06",
+        "count": 9,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart71",
+        "count": 9,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella42deg",
+        "count": 9,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellaboard0degb",
+        "count": 9,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellaboard90degb",
+        "count": 9,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella09",
+        "count": 9,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella18",
+        "count": 9,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella20",
+        "count": 9,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "SlopeBack",
+        "count": 8,
+        "width": 16,
+        "height": 16,
+        "scale": 1.0,
+        "renderWidth": 16,
+        "renderHeight": 16
+      },
+      {
+        "identifier": "finabodyinside02",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyinside03",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco09",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart62",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart66",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella16degb",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella14",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella19",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellaglasse",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfind2p3",
+        "count": 8,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabelt06",
+        "count": 7,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco02",
+        "count": 7,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart47",
+        "count": 7,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella25deg",
+        "count": 7,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellacap90degb",
+        "count": 7,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella01",
+        "count": 7,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellaplateb",
+        "count": 7,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinb",
+        "count": 7,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyedge01",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finapatch02",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart36",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart39",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella28",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellafinb",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellaglassf",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellagromita",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinf4",
+        "count": 6,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyedge03",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyedge05",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner08",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart42",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella16deg",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella52deg",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellacombo12",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella04",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella15a",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella40",
+        "count": 5,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyinside04",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyinside05",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner14",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart02",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart55",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finbodyinside07",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shellacap90dega",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella08",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella39",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinep1",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinf1",
+        "count": 4,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyedge06",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyedge08",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyinside13",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner04",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco01",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco03",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco07",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart04",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart09",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart17",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart25",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart38",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart40",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart43",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart50",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart54",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart61",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart68",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart70",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella34deg",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella17b",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella22",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellabumperb",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellaglassb",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellaplatea",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfind",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfind3p3",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinf3",
+        "count": 3,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "Shella47deg",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyedge02",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyinside01",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finabodyinside06",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner03",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner11",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco08",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart18",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart21",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart48",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart49",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart72",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart73",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella38deg",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella43deg",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella57deg",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella11",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella30",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellabumpera",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellalightsa",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfind3p1",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinep2",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinfp3",
+        "count": 2,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "Shella51deg",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "Shella70deg",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner05",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner07",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finacorner09",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco04",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finadeco05",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart06",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart10",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart16",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart24",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart26",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart27",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart30",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart31",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart32",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart34",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart35",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart37",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart45",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart46",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart52",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart53",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "finawingpart59",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella26deg",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "shella45deg",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella15b",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella23",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella27",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella32d",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshella37",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellafina",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellafind",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellaglassd",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "sshellaplatexl",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfind2p1",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      },
+      {
+        "identifier": "tailfinf2",
+        "count": 1,
+        "width": null,
+        "height": null,
+        "scale": null,
+        "renderWidth": null,
+        "renderHeight": null
+      }
+    ],
+    "recommendedSlopePrefabs": [
+      "shella0deg",
+      "sshella17a",
+      "shellaboard90dega",
+      "finabelt01",
+      "shellacap0degb",
+      "shella90deg",
+      "finapatch01",
+      "finadeco10"
+    ]
+  },
+  "perSubmarine": [
+    {
+      "file": "Azimuth.sub",
+      "hulls": 16,
+      "items": 408,
+      "structures": 310,
+      "horizontalHatches": 6,
+      "lights": 44,
+      "extinguishers": 2,
+      "divingsuitlockers": 5
+    },
+    {
+      "file": "Barsuk.sub",
+      "hulls": 11,
+      "items": 255,
+      "structures": 285,
+      "horizontalHatches": 4,
+      "lights": 14,
+      "extinguishers": 1,
+      "divingsuitlockers": 3
+    },
+    {
+      "file": "Berilia.sub",
+      "hulls": 33,
+      "items": 1008,
+      "structures": 926,
+      "horizontalHatches": 11,
+      "lights": 95,
+      "extinguishers": 8,
+      "divingsuitlockers": 15
+    },
+    {
+      "file": "Camel.sub",
+      "hulls": 26,
+      "items": 437,
+      "structures": 425,
+      "horizontalHatches": 8,
+      "lights": 64,
+      "extinguishers": 2,
+      "divingsuitlockers": 5
+    },
+    {
+      "file": "Dugong.sub",
+      "hulls": 16,
+      "items": 375,
+      "structures": 269,
+      "horizontalHatches": 6,
+      "lights": 37,
+      "extinguishers": 2,
+      "divingsuitlockers": 5
+    },
+    {
+      "file": "Hemulen.sub",
+      "hulls": 17,
+      "items": 238,
+      "structures": 179,
+      "horizontalHatches": 6,
+      "lights": 25,
+      "extinguishers": 0,
+      "divingsuitlockers": 5
+    },
+    {
+      "file": "Herja.sub",
+      "hulls": 18,
+      "items": 400,
+      "structures": 340,
+      "horizontalHatches": 6,
+      "lights": 56,
+      "extinguishers": 2,
+      "divingsuitlockers": 7
+    },
+    {
+      "file": "Humpback.sub",
+      "hulls": 18,
+      "items": 396,
+      "structures": 348,
+      "horizontalHatches": 5,
+      "lights": 40,
+      "extinguishers": 2,
+      "divingsuitlockers": 6
+    },
+    {
+      "file": "Kastrull.sub",
+      "hulls": 32,
+      "items": 770,
+      "structures": 489,
+      "horizontalHatches": 7,
+      "lights": 57,
+      "extinguishers": 2,
+      "divingsuitlockers": 8
+    },
+    {
+      "file": "KastrullDrone.sub",
+      "hulls": 4,
+      "items": 90,
+      "structures": 62,
+      "horizontalHatches": 2,
+      "lights": 6,
+      "extinguishers": 0,
+      "divingsuitlockers": 0
+    },
+    {
+      "file": "Mule.sub",
+      "hulls": 12,
+      "items": 231,
+      "structures": 318,
+      "horizontalHatches": 3,
+      "lights": 33,
+      "extinguishers": 1,
+      "divingsuitlockers": 4
+    },
+    {
+      "file": "Orca.sub",
+      "hulls": 18,
+      "items": 437,
+      "structures": 401,
+      "horizontalHatches": 12,
+      "lights": 48,
+      "extinguishers": 2,
+      "divingsuitlockers": 6
+    },
+    {
+      "file": "Orca2.sub",
+      "hulls": 20,
+      "items": 471,
+      "structures": 358,
+      "horizontalHatches": 10,
+      "lights": 55,
+      "extinguishers": 2,
+      "divingsuitlockers": 6
+    },
+    {
+      "file": "PowerTestSub.sub",
+      "hulls": 2,
+      "items": 131,
+      "structures": 7,
+      "horizontalHatches": 0,
+      "lights": 17,
+      "extinguishers": 0,
+      "divingsuitlockers": 0
+    },
+    {
+      "file": "R-29.sub",
+      "hulls": 22,
+      "items": 732,
+      "structures": 456,
+      "horizontalHatches": 8,
+      "lights": 68,
+      "extinguishers": 4,
+      "divingsuitlockers": 8
+    },
+    {
+      "file": "Remora.sub",
+      "hulls": 27,
+      "items": 661,
+      "structures": 327,
+      "horizontalHatches": 7,
+      "lights": 54,
+      "extinguishers": 3,
+      "divingsuitlockers": 7
+    },
+    {
+      "file": "RemoraDrone.sub",
+      "hulls": 5,
+      "items": 72,
+      "structures": 52,
+      "horizontalHatches": 0,
+      "lights": 6,
+      "extinguishers": 0,
+      "divingsuitlockers": 0
+    },
+    {
+      "file": "Selkie.sub",
+      "hulls": 10,
+      "items": 145,
+      "structures": 94,
+      "horizontalHatches": 2,
+      "lights": 18,
+      "extinguishers": 0,
+      "divingsuitlockers": 2
+    },
+    {
+      "file": "Typhon.sub",
+      "hulls": 31,
+      "items": 587,
+      "structures": 577,
+      "horizontalHatches": 17,
+      "lights": 68,
+      "extinguishers": 2,
+      "divingsuitlockers": 9
+    },
+    {
+      "file": "Typhon2.sub",
+      "hulls": 28,
+      "items": 780,
+      "structures": 478,
+      "horizontalHatches": 7,
+      "lights": 59,
+      "extinguishers": 2,
+      "divingsuitlockers": 10
+    },
+    {
+      "file": "Venture.sub",
+      "hulls": 13,
+      "items": 235,
+      "structures": 142,
+      "horizontalHatches": 5,
+      "lights": 24,
+      "extinguishers": 0,
+      "divingsuitlockers": 3
+    },
+    {
+      "file": "Wallaby.sub",
+      "hulls": 16,
+      "items": 356,
+      "structures": 379,
+      "horizontalHatches": 6,
+      "lights": 30,
+      "extinguishers": 1,
+      "divingsuitlockers": 5
+    },
+    {
+      "file": "Winterhalter.sub",
+      "hulls": 25,
+      "items": 556,
+      "structures": 359,
+      "horizontalHatches": 3,
+      "lights": 79,
+      "extinguishers": 3,
+      "divingsuitlockers": 8
+    }
+  ],
+  "recommendations": {
+    "horizontalDoorPrefab": "doorwbuttons",
+    "verticalHatchPrefab": "hatchwbuttons",
+    "hatchPlatform": {
+      "prefab": "platform",
+      "width": 128,
+      "height": 27,
+      "offsetX": 0,
+      "offsetY": -1
+    },
+    "lampPrefab": "lamp",
+    "lampGridSpacing": 240,
+    "lightSourceGridSpacing": 176,
+    "extinguisherPrefab": "extinguisher",
+    "ammoPrefab": "coilgunammobox",
+    "lockerPrefab": "divingsuitlocker"
+  },
+  "validationErrors": []
+}

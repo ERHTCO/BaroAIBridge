@@ -1,0 +1,1282 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "remora_medbay",
+  "name": "Remora medbay",
+  "source": {
+    "submarineFile": "Remora.sub",
+    "hullIds": [
+      "29"
+    ]
+  },
+  "bounds": {
+    "x": 0,
+    "y": 272,
+    "width": 512,
+    "height": 272
+  },
+  "sourceOrigin": {
+    "x": -160,
+    "y": 112
+  },
+  "hulls": [
+    {
+      "id": "h29",
+      "rect": {
+        "x": 16,
+        "y": 256,
+        "width": 480,
+        "height": 240
+      },
+      "roomName": "roomname.medbay"
+    }
+  ],
+  "structures": [
+    {
+      "id": "s83",
+      "prefab": "ff_y_wall",
+      "rect": {
+        "x": 0,
+        "y": 224,
+        "width": 48,
+        "height": 208
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s185",
+      "prefab": "opbg_manageroffice3",
+      "rect": {
+        "x": 32,
+        "y": 240,
+        "width": 464,
+        "height": 240
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s198",
+      "prefab": "ff_x_wall",
+      "rect": {
+        "x": -80,
+        "y": 256,
+        "width": 416,
+        "height": 48
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s404",
+      "prefab": "CableHolderHorizontal2",
+      "rect": {
+        "x": -1840,
+        "y": 225,
+        "width": 4112,
+        "height": 28
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s580",
+      "prefab": "inwalllcaph2",
+      "rect": {
+        "x": 0,
+        "y": 256,
+        "width": 51,
+        "height": 48
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s591",
+      "prefab": "inwalllcaph2",
+      "rect": {
+        "x": 480,
+        "y": 256,
+        "width": 51,
+        "height": 48
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s749",
+      "prefab": "decowire2",
+      "rect": {
+        "x": 48,
+        "y": 208,
+        "width": 160,
+        "height": 32
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s772",
+      "prefab": "largehorizontalback",
+      "rect": {
+        "x": 176,
+        "y": 288,
+        "width": 656,
+        "height": 64
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s782",
+      "prefab": "decowire3",
+      "rect": {
+        "x": 320,
+        "y": 208,
+        "width": 144,
+        "height": 120
+      },
+      "flippedX": true,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s1335",
+      "prefab": "inwalllcaph1",
+      "rect": {
+        "x": 311,
+        "y": 256,
+        "width": 27,
+        "height": 50
+      },
+      "flippedX": true,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s1338",
+      "prefab": "inwalllcaph1",
+      "rect": {
+        "x": 368,
+        "y": 256,
+        "width": 27,
+        "height": 50
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s1341",
+      "prefab": "ff_x_wall",
+      "rect": {
+        "x": 368,
+        "y": 256,
+        "width": 224,
+        "height": 48
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g964",
+      "rect": {
+        "x": 487,
+        "y": 224,
+        "width": 34,
+        "height": 208
+      },
+      "isHorizontal": true
+    },
+    {
+      "id": "g1331",
+      "rect": {
+        "x": 337,
+        "y": 21,
+        "width": 32,
+        "height": 42
+      },
+      "isHorizontal": false
+    },
+    {
+      "id": "g1337",
+      "rect": {
+        "x": 337,
+        "y": 261,
+        "width": 32,
+        "height": 42
+      },
+      "isHorizontal": false
+    }
+  ],
+  "items": [
+    {
+      "id": "i47",
+      "prefab": "windoweddoorwbuttons",
+      "sourceRect": {
+        "x": 492,
+        "y": 224,
+        "width": 24,
+        "height": 208
+      },
+      "position": {
+        "x": 504.0,
+        "y": 120.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "g964"
+      ],
+      "componentProperties": {}
+    },
+    {
+      "id": "i80",
+      "prefab": "medicalfabricator",
+      "sourceRect": {
+        "x": 192,
+        "y": 178,
+        "width": 140,
+        "height": 168
+      },
+      "position": {
+        "x": 262.0,
+        "y": 94.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "i189"
+      ],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i89",
+      "prefab": "notcomponent",
+      "sourceRect": {
+        "x": 496,
+        "y": 240,
+        "width": 15,
+        "height": 13
+      },
+      "position": {
+        "x": 503.5,
+        "y": 233.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i189",
+      "prefab": "medcabinet",
+      "sourceRect": {
+        "x": 57,
+        "y": 176,
+        "width": 104,
+        "height": 173
+      },
+      "position": {
+        "x": 109.0,
+        "y": 89.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "i80"
+      ],
+      "componentProperties": {}
+    },
+    {
+      "id": "i201",
+      "prefab": "andcomponent",
+      "sourceRect": {
+        "x": 480,
+        "y": 240,
+        "width": 15,
+        "height": 14
+      },
+      "position": {
+        "x": 487.5,
+        "y": 233.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i247",
+      "prefab": "delaycomponent",
+      "sourceRect": {
+        "x": 496,
+        "y": 13,
+        "width": 15,
+        "height": 13
+      },
+      "position": {
+        "x": 503.5,
+        "y": 6.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i349",
+      "prefab": "lightfluorescentl01",
+      "sourceRect": {
+        "x": 121,
+        "y": 202,
+        "width": 173,
+        "height": 45
+      },
+      "position": {
+        "x": 207.5,
+        "y": 179.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.33,
+      "linkedTo": [],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i414",
+      "prefab": "junctionbox",
+      "sourceRect": {
+        "x": 401,
+        "y": 192,
+        "width": 54,
+        "height": 90
+      },
+      "position": {
+        "x": 428.0,
+        "y": 147.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i509",
+      "prefab": "vent",
+      "sourceRect": {
+        "x": 371,
+        "y": 88,
+        "width": 64,
+        "height": 64
+      },
+      "position": {
+        "x": 403.0,
+        "y": 56.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i962",
+      "prefab": "delaycomponent",
+      "sourceRect": {
+        "x": 496,
+        "y": 256,
+        "width": 15,
+        "height": 13
+      },
+      "position": {
+        "x": 503.5,
+        "y": 249.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i963",
+      "prefab": "motiondetector",
+      "sourceRect": {
+        "x": 493,
+        "y": 224,
+        "width": 22,
+        "height": 21
+      },
+      "position": {
+        "x": 504.0,
+        "y": 213.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1173",
+      "prefab": "relaycomponent",
+      "sourceRect": {
+        "x": 416,
+        "y": 248,
+        "width": 15,
+        "height": 13
+      },
+      "position": {
+        "x": 423.5,
+        "y": 241.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {
+        "RelayComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i1183",
+      "prefab": "relaycomponent",
+      "sourceRect": {
+        "x": 432,
+        "y": 248,
+        "width": 15,
+        "height": 13
+      },
+      "position": {
+        "x": 439.5,
+        "y": 241.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {
+        "RelayComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i1199",
+      "prefab": "toxcabinet",
+      "sourceRect": {
+        "x": 336,
+        "y": 193,
+        "width": 62,
+        "height": 74
+      },
+      "position": {
+        "x": 367.0,
+        "y": 156.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1330",
+      "prefab": "ductblock",
+      "sourceRect": {
+        "x": 337,
+        "y": 16,
+        "width": 32,
+        "height": 32
+      },
+      "position": {
+        "x": 353.0,
+        "y": 0.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "g1331"
+      ],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1333",
+      "prefab": "waterdetector",
+      "sourceRect": {
+        "x": 370,
+        "y": 29,
+        "width": 20,
+        "height": 14
+      },
+      "position": {
+        "x": 380.0,
+        "y": 22.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1336",
+      "prefab": "ductblock",
+      "sourceRect": {
+        "x": 337,
+        "y": 256,
+        "width": 32,
+        "height": 32
+      },
+      "position": {
+        "x": 353.0,
+        "y": 240.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "g1337"
+      ],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1339",
+      "prefab": "waterdetector",
+      "sourceRect": {
+        "x": 370,
+        "y": 269,
+        "width": 20,
+        "height": 14
+      },
+      "position": {
+        "x": 380.0,
+        "y": 262.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1175",
+      "prefab": "redwire",
+      "sourceRect": {
+        "x": 454,
+        "y": 275,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 475.0,
+        "y": 267.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    },
+    {
+      "id": "i1176",
+      "prefab": "redwire",
+      "sourceRect": {
+        "x": 502,
+        "y": 276,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 523.0,
+        "y": 268.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    },
+    {
+      "id": "i1220",
+      "prefab": "bluewire",
+      "sourceRect": {
+        "x": 484,
+        "y": 18,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 505.0,
+        "y": 10.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    },
+    {
+      "id": "i1221",
+      "prefab": "bluewire",
+      "sourceRect": {
+        "x": 485,
+        "y": 0,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 506.0,
+        "y": -8.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    },
+    {
+      "id": "i1413",
+      "prefab": "redwire",
+      "sourceRect": {
+        "x": 408,
+        "y": 161,
+        "width": 42,
+        "height": 16
+      },
+      "position": {
+        "x": 429.0,
+        "y": 153.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {},
+      "isWire": true
+    }
+  ],
+  "wires": [
+    {
+      "id": "w48",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i89",
+        "connection": "signal_in"
+      },
+      "to": {
+        "itemId": "i963",
+        "connection": "state_out"
+      },
+      "nodes": [
+        {
+          "x": 503.5,
+          "y": 233.5
+        },
+        {
+          "x": 504.0,
+          "y": 213.5
+        }
+      ]
+    },
+    {
+      "id": "w49",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i89",
+        "connection": "signal_out"
+      },
+      "to": {
+        "itemId": "i201",
+        "connection": "signal_in1"
+      },
+      "nodes": [
+        {
+          "x": 503.5,
+          "y": 233.5
+        },
+        {
+          "x": 487.5,
+          "y": 233.0
+        }
+      ]
+    },
+    {
+      "id": "w50",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i201",
+        "connection": "signal_in2"
+      },
+      "to": {
+        "itemId": "i962",
+        "connection": "signal_out"
+      },
+      "nodes": [
+        {
+          "x": 487.5,
+          "y": 233.0
+        },
+        {
+          "x": 503.5,
+          "y": 249.5
+        }
+      ]
+    },
+    {
+      "id": "w75",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i962",
+        "connection": "signal_in"
+      },
+      "to": {
+        "itemId": "i963",
+        "connection": "state_out"
+      },
+      "nodes": [
+        {
+          "x": 503.5,
+          "y": 249.5
+        },
+        {
+          "x": 504.0,
+          "y": 213.5
+        }
+      ]
+    },
+    {
+      "id": "w76",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i47",
+        "connection": "set_state"
+      },
+      "to": {
+        "itemId": "i201",
+        "connection": "signal_out"
+      },
+      "nodes": [
+        {
+          "x": 504.0,
+          "y": 216.0
+        },
+        {
+          "x": 487.5,
+          "y": 233.0
+        }
+      ]
+    },
+    {
+      "id": "w449",
+      "prefab": "redwire",
+      "from": {
+        "itemId": "i349",
+        "connection": "power"
+      },
+      "to": {
+        "itemId": "i414",
+        "connection": "power"
+      },
+      "nodes": [
+        {
+          "x": 176.0,
+          "y": 192.0
+        },
+        {
+          "x": 176.0,
+          "y": 208.0
+        },
+        {
+          "x": 392.0,
+          "y": 208.0
+        },
+        {
+          "x": 408.0,
+          "y": 184.0
+        }
+      ]
+    },
+    {
+      "id": "w450",
+      "prefab": "redwire",
+      "from": {
+        "itemId": "i80",
+        "connection": "power_in"
+      },
+      "to": {
+        "itemId": "i414",
+        "connection": "power"
+      },
+      "nodes": [
+        {
+          "x": 216.0,
+          "y": 128.0
+        },
+        {
+          "x": 216.0,
+          "y": 208.0
+        },
+        {
+          "x": 400.0,
+          "y": 208.0
+        },
+        {
+          "x": 416.0,
+          "y": 184.0
+        }
+      ]
+    },
+    {
+      "id": "w1185",
+      "prefab": "redwire",
+      "from": {
+        "itemId": "i1173",
+        "connection": "power_out"
+      },
+      "to": {
+        "itemId": "i1183",
+        "connection": "power_in"
+      },
+      "nodes": [
+        {
+          "x": 423.5,
+          "y": 241.5
+        },
+        {
+          "x": 439.5,
+          "y": 241.5
+        }
+      ]
+    },
+    {
+      "id": "w1334",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i1330",
+        "connection": "set_state"
+      },
+      "to": {
+        "itemId": "i1333",
+        "connection": "signal_out"
+      },
+      "nodes": [
+        {
+          "x": 353.0,
+          "y": 0.0
+        },
+        {
+          "x": 380.0,
+          "y": 22.0
+        }
+      ]
+    },
+    {
+      "id": "w1340",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i1336",
+        "connection": "set_state"
+      },
+      "to": {
+        "itemId": "i1339",
+        "connection": "signal_out"
+      },
+      "nodes": [
+        {
+          "x": 353.0,
+          "y": 240.0
+        },
+        {
+          "x": 380.0,
+          "y": 262.0
+        }
+      ]
+    }
+  ],
+  "waypoints": [
+    {
+      "id": "wp137",
+      "position": {
+        "x": 63.0,
+        "y": 129.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp139"
+      ]
+    },
+    {
+      "id": "wp139",
+      "position": {
+        "x": 163.0,
+        "y": 129.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp137",
+        "wp143"
+      ]
+    },
+    {
+      "id": "wp143",
+      "position": {
+        "x": 263.0,
+        "y": 129.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp139",
+        "wp147"
+      ]
+    },
+    {
+      "id": "wp147",
+      "position": {
+        "x": 363.0,
+        "y": 129.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp143",
+        "wp1144"
+      ]
+    },
+    {
+      "id": "wp548",
+      "position": {
+        "x": 112.0,
+        "y": 112.0
+      },
+      "spawnType": "Human",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": []
+    }
+  ],
+  "passagePorts": [
+    {
+      "id": "p_left",
+      "kind": "door",
+      "anchor": {
+        "x": 16,
+        "y": 80
+      },
+      "normal": "left",
+      "width": 128,
+      "gapId": null,
+      "doorId": null,
+      "ladderItemId": null,
+      "externalDockOnly": false,
+      "whenConnected": {
+        "keepWallOn": "from",
+        "removeIds": [
+          "s83",
+          "s580"
+        ]
+      },
+      "whenSealed": {
+        "removeIds": [],
+        "addWalls": []
+      }
+    },
+    {
+      "id": "p_right",
+      "kind": "door",
+      "anchor": {
+        "x": 496,
+        "y": 80
+      },
+      "normal": "right",
+      "width": 128,
+      "gapId": null,
+      "doorId": null,
+      "ladderItemId": null,
+      "externalDockOnly": false,
+      "whenConnected": {
+        "keepWallOn": "from",
+        "removeIds": [
+          "s591",
+          "s772",
+          "s1341"
+        ]
+      },
+      "whenSealed": {
+        "removeIds": [],
+        "addWalls": []
+      }
+    }
+  ],
+  "netPorts": [
+    {
+      "id": "net_cross_up",
+      "pins": [
+        {
+          "itemId": "i1173",
+          "connection": "power_out",
+          "route": [
+            {
+              "x": 423.5,
+              "y": 241.5
+            }
+          ],
+          "exit": {
+            "x": 423.5,
+            "y": 256.0
+          },
+          "sourceWireId": "w1174"
+        },
+        {
+          "itemId": "i1183",
+          "connection": "power_out",
+          "route": [
+            {
+              "x": 439.5,
+              "y": 241.5
+            }
+          ],
+          "exit": {
+            "x": 439.5,
+            "y": 256.0
+          },
+          "sourceWireId": "w1186"
+        },
+        {
+          "itemId": "i1183",
+          "connection": "power_out",
+          "route": [
+            {
+              "x": 439.5,
+              "y": 241.5
+            }
+          ],
+          "exit": {
+            "x": 439.5,
+            "y": 256.0
+          },
+          "sourceWireId": "w1187"
+        },
+        {
+          "itemId": "i1183",
+          "connection": "power_out",
+          "route": [
+            {
+              "x": 439.5,
+              "y": 241.5
+            }
+          ],
+          "exit": {
+            "x": 439.5,
+            "y": 256.0
+          },
+          "sourceWireId": "w1188"
+        }
+      ],
+      "sourceWires": [
+        "w1174",
+        "w1186",
+        "w1187",
+        "w1188"
+      ]
+    },
+    {
+      "id": "net_cross_right",
+      "pins": [
+        {
+          "itemId": "i1173",
+          "connection": "power_out",
+          "route": [
+            {
+              "x": 423.5,
+              "y": 241.5
+            }
+          ],
+          "exit": {
+            "x": 496.0,
+            "y": 241.5
+          },
+          "sourceWireId": "w1175"
+        },
+        {
+          "itemId": "i1173",
+          "connection": "power_out",
+          "route": [
+            {
+              "x": 423.5,
+              "y": 241.5
+            }
+          ],
+          "exit": {
+            "x": 496.0,
+            "y": 241.5
+          },
+          "sourceWireId": "w1176"
+        }
+      ],
+      "sourceWires": [
+        "w1175",
+        "w1176"
+      ]
+    },
+    {
+      "id": "net_cross_left",
+      "pins": [
+        {
+          "itemId": "i1173",
+          "connection": "power_in",
+          "route": [
+            {
+              "x": 423.5,
+              "y": 241.5
+            }
+          ],
+          "exit": {
+            "x": 16.0,
+            "y": 241.5
+          },
+          "sourceWireId": "w1182"
+        },
+        {
+          "itemId": "i414",
+          "connection": "power",
+          "route": [
+            {
+              "x": 428.0,
+              "y": 147.0
+            }
+          ],
+          "exit": {
+            "x": 16.0,
+            "y": 147.0
+          },
+          "sourceWireId": "w1413"
+        }
+      ],
+      "sourceWires": [
+        "w1182",
+        "w1413"
+      ]
+    },
+    {
+      "id": "net_cross_down",
+      "pins": [
+        {
+          "itemId": "i247",
+          "connection": "signal_out",
+          "route": [
+            {
+              "x": 503.5,
+              "y": 6.5
+            }
+          ],
+          "exit": {
+            "x": 503.5,
+            "y": 16.0
+          },
+          "sourceWireId": "w1212"
+        },
+        {
+          "itemId": "i247",
+          "connection": "signal_in",
+          "route": [
+            {
+              "x": 503.5,
+              "y": 6.5
+            }
+          ],
+          "exit": {
+            "x": 503.5,
+            "y": 16.0
+          },
+          "sourceWireId": "w1220"
+        }
+      ],
+      "sourceWires": [
+        "w1212",
+        "w1220"
+      ]
+    }
+  ],
+  "hullStyle": "remora",
+  "placementZone": "midship",
+  "metadata": {
+    "sourceSubmarine": "Remora.sub",
+    "assemblyRole": "medical",
+    "hullStyle": "remora",
+    "placementZone": "midship",
+    "hullIds": [
+      "29"
+    ]
+  }
+}

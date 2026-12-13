@@ -1,0 +1,1482 @@
+{
+  "schemaVersion": 1,
+  "phase": "5B-P0",
+  "sources": [
+    "Barsuk.sub",
+    "Dugong.sub",
+    "Remora.sub"
+  ],
+  "coordinateContract": "docs/modular_assembly_contract.md",
+  "assemblyPlanSchema": "schemas/assembly_plan.schema.json",
+  "completeHullStyles": [
+    "remora"
+  ],
+  "modules": [
+    {
+      "id": "barsuk_ballast",
+      "name": "Official Barsuk Ballast Room",
+      "roles": [
+        "ballast"
+      ],
+      "hullStyle": "barsuk",
+      "placementZone": "keel",
+      "source": "Barsuk.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 256
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_ballast_top",
+          "kind": "hatch",
+          "side": "up",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "hatch:up:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        },
+        {
+          "id": "p_ballast_bottom",
+          "kind": "hatch",
+          "side": "down",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "hatch:down:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        }
+      ],
+      "netPortCount": 4,
+      "netPorts": [
+        {
+          "id": "net_cross_right",
+          "pinCount": 1,
+          "tags": [
+            "net:power_out"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 3,
+          "tags": [
+            "net:power",
+            "net:signal_out"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 3,
+          "tags": [
+            "net:power",
+            "net:power_out"
+          ]
+        },
+        {
+          "id": "net_ballast_standby",
+          "pinCount": 1,
+          "tags": [
+            "net:power"
+          ]
+        }
+      ],
+      "summary": "Official Barsuk ballast room",
+      "tags": [
+        "ballast",
+        "pump",
+        "logic"
+      ]
+    },
+    {
+      "id": "barsuk_command",
+      "name": "Official Barsuk Command Room",
+      "roles": [
+        "command"
+      ],
+      "hullStyle": "barsuk",
+      "placementZone": "midship",
+      "source": "Barsuk.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 800,
+        "height": 272
+      },
+      "hullCount": 1,
+      "portCount": 1,
+      "ports": [
+        {
+          "id": "p_command_left",
+          "kind": "door",
+          "side": "left",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 3,
+      "netPorts": [
+        {
+          "id": "net_cross_left",
+          "pinCount": 6,
+          "tags": [
+            "net:power_in",
+            "net:signal_out",
+            "net:signal_out1",
+            "net:toggle_docking",
+            "net:velocity_x_out",
+            "net:velocity_y_out"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 1,
+          "tags": [
+            "net:signal_in1"
+          ]
+        },
+        {
+          "id": "net_command_power_in",
+          "pinCount": 1,
+          "tags": [
+            "net:power_in"
+          ]
+        }
+      ],
+      "summary": "Official Barsuk command room",
+      "tags": [
+        "command",
+        "bridge",
+        "navigation"
+      ]
+    },
+    {
+      "id": "barsuk_gunnery",
+      "name": "Official Barsuk Gunnery/Weapon Room",
+      "roles": [
+        "weapon"
+      ],
+      "hullStyle": "barsuk",
+      "placementZone": "midship",
+      "source": "Barsuk.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 912,
+        "height": 288
+      },
+      "hullCount": 1,
+      "portCount": 3,
+      "ports": [
+        {
+          "id": "p_gunnery_left",
+          "kind": "door",
+          "side": "left",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_gunnery_right",
+          "kind": "door",
+          "side": "right",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_gunnery_bottom",
+          "kind": "hatch",
+          "side": "down",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "hatch:down:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        }
+      ],
+      "netPortCount": 5,
+      "netPorts": [
+        {
+          "id": "net_cross_right",
+          "pinCount": 3,
+          "tags": [
+            "net:position_out",
+            "net:signal_out",
+            "net:trigger_out"
+          ]
+        },
+        {
+          "id": "net_cross_up",
+          "pinCount": 3,
+          "tags": [
+            "net:power",
+            "net:set_state"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 6,
+          "tags": [
+            "net:position_out",
+            "net:power",
+            "net:signal_in",
+            "net:signal_out",
+            "net:trigger_out"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 3,
+          "tags": [
+            "net:position_out",
+            "net:signal_out",
+            "net:trigger_out"
+          ]
+        },
+        {
+          "id": "net_gunnery_power_in",
+          "pinCount": 1,
+          "tags": [
+            "net:power"
+          ]
+        }
+      ],
+      "summary": "Official Barsuk gunnery room",
+      "tags": [
+        "weapon",
+        "turret",
+        "loader",
+        "periscope"
+      ]
+    },
+    {
+      "id": "barsuk_reactor",
+      "name": "Official Barsuk Reactor/Power Room",
+      "roles": [
+        "reactor"
+      ],
+      "hullStyle": "barsuk",
+      "placementZone": "midship",
+      "source": "Barsuk.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 784,
+        "height": 544
+      },
+      "hullCount": 2,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_reactor_right",
+          "kind": "door",
+          "side": "right",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_reactor_left_sealed",
+          "kind": "door",
+          "side": "left",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 5,
+      "netPorts": [
+        {
+          "id": "net_cross_down",
+          "pinCount": 2,
+          "tags": [
+            "net:power",
+            "net:signal_out"
+          ]
+        },
+        {
+          "id": "net_cross_right",
+          "pinCount": 5,
+          "tags": [
+            "net:power",
+            "net:set_force"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 1,
+          "tags": [
+            "net:power"
+          ]
+        },
+        {
+          "id": "net_reactor_gunnery_power",
+          "pinCount": 1,
+          "tags": [
+            "net:power"
+          ]
+        },
+        {
+          "id": "net_reactor_command_power",
+          "pinCount": 1,
+          "tags": [
+            "net:power"
+          ]
+        }
+      ],
+      "summary": "Official Barsuk reactor/power room",
+      "tags": [
+        "reactor",
+        "power",
+        "electrical"
+      ]
+    },
+    {
+      "id": "barsuk_stern_cap",
+      "name": "Barsuk stowage end cap with outer shell",
+      "roles": [
+        "stern"
+      ],
+      "hullStyle": "barsuk",
+      "placementZone": "stern",
+      "source": "Barsuk.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 256
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_stern_right",
+          "kind": "door",
+          "side": "right",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_stern_left_cap",
+          "kind": "door",
+          "side": "left",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 1,
+      "netPorts": [
+        {
+          "id": "net_cross_right",
+          "pinCount": 3,
+          "tags": [
+            "net:position_in",
+            "net:power_in",
+            "net:trigger_in"
+          ]
+        }
+      ],
+      "summary": "Official Barsuk stowage stern cap",
+      "tags": [
+        "stern",
+        "armor",
+        "end-cap"
+      ]
+    },
+    {
+      "id": "dugong_airlock",
+      "name": "Dugong airlock with diving hatch and docking hatch",
+      "roles": [
+        "airlock"
+      ],
+      "hullStyle": "dugong",
+      "placementZone": "midship",
+      "source": "Dugong.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 272,
+        "height": 272
+      },
+      "hullCount": 1,
+      "portCount": 3,
+      "ports": [
+        {
+          "id": "p_airlock_left",
+          "kind": "door",
+          "side": "left",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_airlock_right",
+          "kind": "door",
+          "side": "right",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_airlock_top",
+          "kind": "hatch",
+          "side": "up",
+          "width": 128,
+          "externalDockOnly": true,
+          "tags": [
+            "hatch:up:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        }
+      ],
+      "netPortCount": 2,
+      "netPorts": [
+        {
+          "id": "net_cross_down",
+          "pinCount": 3,
+          "tags": [
+            "net:power",
+            "net:state_out"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 1,
+          "tags": [
+            "net:toggle"
+          ]
+        }
+      ],
+      "summary": "Official Dugong airlock",
+      "tags": [
+        "airlock",
+        "divingsuit",
+        "docking"
+      ]
+    },
+    {
+      "id": "dugong_bow_cap",
+      "name": "Dugong armored ballast/end section (bow cap with outer shell)",
+      "roles": [
+        "bow"
+      ],
+      "hullStyle": "dugong",
+      "placementZone": "bow",
+      "source": "Dugong.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 432,
+        "height": 320
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_bow_top",
+          "kind": "hatch",
+          "side": "up",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "hatch:up:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        },
+        {
+          "id": "p_bow_bottom",
+          "kind": "hatch",
+          "side": "down",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "hatch:down:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        }
+      ],
+      "netPortCount": 3,
+      "netPorts": [
+        {
+          "id": "net_cross_down",
+          "pinCount": 2,
+          "tags": [
+            "net:signal_in4",
+            "net:signal_out"
+          ]
+        },
+        {
+          "id": "net_cross_right",
+          "pinCount": 17,
+          "tags": [
+            "net:power_in",
+            "net:signal_in0",
+            "net:signal_in1",
+            "net:signal_in2",
+            "net:signal_in5",
+            "net:signal_in6",
+            "net:signal_in7",
+            "net:signal_in9",
+            "net:signal_out0",
+            "net:signal_out1",
+            "net:signal_out2",
+            "net:signal_out3",
+            "net:signal_out4"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 1,
+          "tags": [
+            "net:signal_in3"
+          ]
+        }
+      ],
+      "summary": "Official Dugong ballast bow cap",
+      "tags": [
+        "bow",
+        "armor",
+        "ballast-space"
+      ]
+    },
+    {
+      "id": "dugong_engine",
+      "name": "Dugong three-hull engine room / stern machinery space",
+      "roles": [
+        "engine"
+      ],
+      "hullStyle": "dugong",
+      "placementZone": "stern",
+      "source": "Dugong.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 688,
+        "height": 352
+      },
+      "hullCount": 3,
+      "portCount": 3,
+      "ports": [
+        {
+          "id": "p_engine_right",
+          "kind": "door",
+          "side": "right",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_engine_bottom",
+          "kind": "hatch",
+          "side": "down",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "hatch:down:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        },
+        {
+          "id": "p_engine_left_cap",
+          "kind": "door",
+          "side": "left",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 1,
+      "netPorts": [
+        {
+          "id": "net_cross_right",
+          "pinCount": 6,
+          "tags": [
+            "net:position_in",
+            "net:power",
+            "net:power_in",
+            "net:signal_out",
+            "net:trigger_in"
+          ]
+        }
+      ],
+      "summary": "Official Dugong engine room",
+      "tags": [
+        "engine",
+        "propulsion",
+        "stern"
+      ]
+    },
+    {
+      "id": "dugong_medbay",
+      "name": "Dugong medbay suitable for production/medical modules",
+      "roles": [
+        "production_medical"
+      ],
+      "hullStyle": "dugong",
+      "placementZone": "midship",
+      "source": "Dugong.sub",
+      "size": {
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 288
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_medbay_left",
+          "kind": "door",
+          "side": "left",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_medbay_right",
+          "kind": "door",
+          "side": "right",
+          "width": 208,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:208",
+            "door:208",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 2,
+      "netPorts": [
+        {
+          "id": "net_cross_up",
+          "pinCount": 2,
+          "tags": [
+            "net:set_state"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 4,
+          "tags": [
+            "net:power_in",
+            "net:trigger_in"
+          ]
+        }
+      ],
+      "summary": "Official Dugong medbay",
+      "tags": [
+        "medical",
+        "medbay"
+      ]
+    },
+    {
+      "id": "remora_airlock",
+      "name": "Remora airlock",
+      "roles": [
+        "airlock"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "midship",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 354,
+        "width": 218,
+        "height": 354
+      },
+      "hullCount": 1,
+      "portCount": 3,
+      "ports": [
+        {
+          "id": "p_left",
+          "kind": "door",
+          "side": "left",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_right",
+          "kind": "door",
+          "side": "right",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_external_dock",
+          "kind": "hatch",
+          "side": "down",
+          "width": 128,
+          "externalDockOnly": true,
+          "tags": [
+            "hatch:down:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        }
+      ],
+      "netPortCount": 2,
+      "netPorts": [
+        {
+          "id": "net_cross_right",
+          "pinCount": 4,
+          "tags": [
+            "net:power_in",
+            "net:power_out",
+            "net:toggle"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 3,
+          "tags": [
+            "net:power_out",
+            "net:toggle"
+          ]
+        }
+      ],
+      "summary": "Remora airlock",
+      "tags": [
+        "airlock",
+        "external-dock"
+      ]
+    },
+    {
+      "id": "remora_bow_cap",
+      "name": "Remora armored bow cap",
+      "roles": [
+        "bow"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "bow",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 272,
+        "width": 360,
+        "height": 272
+      },
+      "hullCount": 1,
+      "portCount": 1,
+      "ports": [
+        {
+          "id": "p_left",
+          "kind": "door",
+          "side": "left",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 0,
+      "netPorts": [],
+      "summary": "Remora armored bow cap",
+      "tags": [
+        "bow",
+        "armor",
+        "end-cap",
+        "sonar-space"
+      ]
+    },
+    {
+      "id": "remora_command",
+      "name": "Remora command room",
+      "roles": [
+        "command"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "midship",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 273,
+        "width": 609,
+        "height": 273
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_left",
+          "kind": "door",
+          "side": "left",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_right",
+          "kind": "door",
+          "side": "right",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 3,
+      "netPorts": [
+        {
+          "id": "net_cross_left",
+          "pinCount": 15,
+          "tags": [
+            "net:power",
+            "net:power_in",
+            "net:set_state",
+            "net:set_text",
+            "net:signal_out1",
+            "net:signal_out2",
+            "net:signal_out3",
+            "net:state_out",
+            "net:toggle_docking",
+            "net:velocity_x_out",
+            "net:velocity_y_out"
+          ]
+        },
+        {
+          "id": "net_cross_up",
+          "pinCount": 1,
+          "tags": [
+            "net:set_state"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 1,
+          "tags": [
+            "net:signal_out0"
+          ]
+        }
+      ],
+      "summary": "Remora command room",
+      "tags": [
+        "command",
+        "navigation"
+      ]
+    },
+    {
+      "id": "remora_engine",
+      "name": "Remora engine/reactor room",
+      "roles": [
+        "engine"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "stern",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 272,
+        "width": 1616,
+        "height": 272
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_left",
+          "kind": "door",
+          "side": "left",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_right",
+          "kind": "door",
+          "side": "right",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 4,
+      "netPorts": [
+        {
+          "id": "net_cross_right",
+          "pinCount": 13,
+          "tags": [
+            "net:power",
+            "net:power_in",
+            "net:power_out",
+            "net:set_force",
+            "net:shutdown",
+            "net:signal_in",
+            "net:signal_out",
+            "net:state_out"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 3,
+          "tags": [
+            "net:power_out",
+            "net:signal_in",
+            "net:signal_out"
+          ]
+        },
+        {
+          "id": "net_cross_up",
+          "pinCount": 2,
+          "tags": [
+            "net:power"
+          ]
+        },
+        {
+          "id": "net_turret_grid",
+          "pinCount": 1,
+          "tags": [
+            "net:power_in"
+          ]
+        }
+      ],
+      "summary": "Remora engine/reactor room",
+      "tags": [
+        "engine",
+        "propulsion",
+        "stern"
+      ]
+    },
+    {
+      "id": "remora_gunnery",
+      "name": "Remora gunnery compartment",
+      "roles": [
+        "weapon"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "midship",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 273,
+        "width": 944,
+        "height": 273
+      },
+      "hullCount": 1,
+      "portCount": 3,
+      "ports": [
+        {
+          "id": "p_left",
+          "kind": "door",
+          "side": "left",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_right",
+          "kind": "door",
+          "side": "right",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_keel_bottom",
+          "kind": "hatch",
+          "side": "down",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "hatch:down:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        }
+      ],
+      "netPortCount": 4,
+      "netPorts": [
+        {
+          "id": "net_cross_left",
+          "pinCount": 7,
+          "tags": [
+            "net:position_out",
+            "net:power_in",
+            "net:signal_out",
+            "net:trigger_out"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 5,
+          "tags": [
+            "net:signal_in",
+            "net:signal_out"
+          ]
+        },
+        {
+          "id": "net_cross_up",
+          "pinCount": 3,
+          "tags": [
+            "net:position_out",
+            "net:set_state",
+            "net:trigger_out"
+          ]
+        },
+        {
+          "id": "net_cross_right",
+          "pinCount": 2,
+          "tags": [
+            "net:power_in",
+            "net:power_out"
+          ]
+        }
+      ],
+      "summary": "Remora gunnery compartment",
+      "tags": [
+        "weapon",
+        "loader",
+        "periscope"
+      ]
+    },
+    {
+      "id": "remora_keel",
+      "name": "Remora keel ballast tank",
+      "roles": [
+        "ballast_keel"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "keel",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 360,
+        "width": 1408,
+        "height": 360
+      },
+      "hullCount": 1,
+      "portCount": 1,
+      "ports": [
+        {
+          "id": "p_top",
+          "kind": "hatch",
+          "side": "up",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "hatch:up:128",
+            "hatch:128",
+            "passage:horizontal"
+          ]
+        }
+      ],
+      "netPortCount": 2,
+      "netPorts": [
+        {
+          "id": "net_cross_up",
+          "pinCount": 1,
+          "tags": [
+            "net:power_in"
+          ]
+        },
+        {
+          "id": "net_cross_right",
+          "pinCount": 1,
+          "tags": [
+            "net:set_targetlevel"
+          ]
+        }
+      ],
+      "summary": "Remora keel ballast tank",
+      "tags": [
+        "keel",
+        "ballast",
+        "pump-space"
+      ]
+    },
+    {
+      "id": "remora_medbay",
+      "name": "Remora medbay",
+      "roles": [
+        "medical"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "midship",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 272,
+        "width": 512,
+        "height": 272
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_left",
+          "kind": "door",
+          "side": "left",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_right",
+          "kind": "door",
+          "side": "right",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 4,
+      "netPorts": [
+        {
+          "id": "net_cross_up",
+          "pinCount": 4,
+          "tags": [
+            "net:power_out"
+          ]
+        },
+        {
+          "id": "net_cross_right",
+          "pinCount": 2,
+          "tags": [
+            "net:power_out"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 2,
+          "tags": [
+            "net:power",
+            "net:power_in"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 2,
+          "tags": [
+            "net:signal_in",
+            "net:signal_out"
+          ]
+        }
+      ],
+      "summary": "Remora medbay",
+      "tags": [
+        "medical",
+        "medbay"
+      ]
+    },
+    {
+      "id": "remora_production",
+      "name": "Remora fabricator/deconstructor production room",
+      "roles": [
+        "production_medical"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "midship",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 272,
+        "width": 1040,
+        "height": 272
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_left",
+          "kind": "door",
+          "side": "left",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_right",
+          "kind": "door",
+          "side": "right",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 4,
+      "netPorts": [
+        {
+          "id": "net_cross_up",
+          "pinCount": 2,
+          "tags": [
+            "net:power_in",
+            "net:set_state"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 1,
+          "tags": [
+            "net:signal_out"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 3,
+          "tags": [
+            "net:power_in",
+            "net:signal_out"
+          ]
+        },
+        {
+          "id": "net_cross_right",
+          "pinCount": 1,
+          "tags": [
+            "net:power"
+          ]
+        }
+      ],
+      "summary": "Remora fabricator/deconstructor production room",
+      "tags": [
+        "production",
+        "fabricator",
+        "deconstructor",
+        "medical"
+      ]
+    },
+    {
+      "id": "remora_reactor",
+      "name": "Remora electrical/power room",
+      "roles": [
+        "reactor"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "midship",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 265,
+        "width": 412,
+        "height": 265
+      },
+      "hullCount": 1,
+      "portCount": 2,
+      "ports": [
+        {
+          "id": "p_left",
+          "kind": "door",
+          "side": "left",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:left:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        },
+        {
+          "id": "p_right",
+          "kind": "door",
+          "side": "right",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 3,
+      "netPorts": [
+        {
+          "id": "net_cross_right",
+          "pinCount": 15,
+          "tags": [
+            "net:power",
+            "net:signal_in"
+          ]
+        },
+        {
+          "id": "net_cross_down",
+          "pinCount": 4,
+          "tags": [
+            "net:power",
+            "net:signal_out"
+          ]
+        },
+        {
+          "id": "net_cross_left",
+          "pinCount": 6,
+          "tags": [
+            "net:power"
+          ]
+        }
+      ],
+      "summary": "Remora electrical/power room",
+      "tags": [
+        "reactor",
+        "power",
+        "midship"
+      ]
+    },
+    {
+      "id": "remora_stern_cap",
+      "name": "Remora stern propulsion cap",
+      "roles": [
+        "stern"
+      ],
+      "hullStyle": "remora",
+      "placementZone": "stern",
+      "source": "Remora.sub",
+      "size": {
+        "x": 0,
+        "y": 184,
+        "width": 96,
+        "height": 184
+      },
+      "hullCount": 1,
+      "portCount": 1,
+      "ports": [
+        {
+          "id": "p_right",
+          "kind": "door",
+          "side": "right",
+          "width": 128,
+          "externalDockOnly": false,
+          "tags": [
+            "door:right:128",
+            "door:128",
+            "passage:vertical"
+          ]
+        }
+      ],
+      "netPortCount": 1,
+      "netPorts": [
+        {
+          "id": "net_cross_right",
+          "pinCount": 2,
+          "tags": [
+            "net:power_in",
+            "net:set_force"
+          ]
+        }
+      ],
+      "summary": "Remora stern propulsion cap",
+      "tags": [
+        "stern",
+        "armor",
+        "end-cap",
+        "propulsion-cap"
+      ]
+    }
+  ],
+  "offlinePreset": "modular_mk1",
+  "presetPlan": "modules/assembly_plan_modular_mk1.json"
+}

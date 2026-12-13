@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://baro-ai-bridge.local/schemas/assembly_plan.schema.json",
+  "title": "BaroAIBridge modular assembly plan",
+  "type": "object",
+  "required": ["schemaVersion", "name", "modules"],
+  "additionalProperties": true,
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "name": {"type": "string"},
+    "allowMixedHullStyle": {"type": "boolean", "default": false},
+    "modules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["instanceId", "module"],
+        "properties": {
+          "instanceId": {"type": "string", "pattern": "^[A-Za-z0-9_]+$"},
+          "module": {"type": "string"},
+          "origin": {"$ref": "#/$defs/point"},
+          "flippedX": {"type": "boolean"},
+          "mirrorX": {"type": "boolean"}
+        }
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fromModule", "fromPort", "toModule", "toPort"],
+        "properties": {
+          "fromModule": {"type": "string"},
+          "fromPort": {"type": "string"},
+          "toModule": {"type": "string"},
+          "toPort": {"type": "string"},
+          "via": {"type": "array", "items": {"$ref": "#/$defs/point"}}
+        }
+      }
+    },
+    "netConnections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fromModule", "fromPort", "toModule", "toPort", "fromPin", "toPin"],
+        "properties": {
+          "fromModule": {"type": "string"},
+          "fromPort": {"type": "string"},
+          "toModule": {"type": "string"},
+          "toPort": {"type": "string"},
+          "fromPin": {"type": "string"},
+          "toPin": {"type": "string"},
+          "via": {"type": "array", "items": {"$ref": "#/$defs/point"}}
+        }
+      }
+    },
+    "sealedPorts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["module", "port"],
+        "properties": {"module": {"type": "string"}, "port": {"type": "string"}}
+      }
+    }
+  },
+  "$defs": {
+    "point": {
+      "type": "object",
+      "required": ["x", "y"],
+      "properties": {"x": {"type": "number"}, "y": {"type": "number"}}
+    },
+    "passagePort": {
+      "type": "object",
+      "required": ["id", "kind", "anchor", "normal", "width"],
+      "properties": {
+        "id": {"type": "string"},
+        "kind": {"enum": ["door", "hatch"]},
+        "anchor": {"$ref": "#/$defs/point"},
+        "normal": {"enum": ["left", "right", "up", "down"]},
+        "width": {"type": "number"},
+        "externalDockOnly": {"type": "boolean", "default": false},
+        "gapId": {"type": ["string", "null"]},
+        "doorId": {"type": ["string", "null"]},
+        "ladderItemId": {"type": ["string", "null"]},
+        "whenConnected": {
+          "type": "object",
+          "properties": {
+            "keepWallOn": {"const": "from"},
+            "removeIds": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "whenSealed": {
+          "type": "object",
+          "properties": {
+            "removeIds": {"type": "array", "items": {"type": "string"}},
+            "addWalls": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["prefab", "rect"],
+                "properties": {
+                  "prefab": {"type": "string"},
+                  "rect": {"$ref": "#/$defs/rect"}
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "netPort": {
+      "type": "object",
+      "required": ["id", "pins"],
+      "properties": {
+        "id": {"type": "string"},
+        "pins": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["itemId", "connection", "exit"],
+            "properties": {
+              "itemId": {"type": "string"},
+              "connection": {"type": "string"},
+              "route": {"type": "array", "items": {"$ref": "#/$defs/point"}},
+              "exit": {"$ref": "#/$defs/point"}
+            }
+          }
+        }
+      }
+    },
+    "rect": {
+      "type": "object",
+      "required": ["x", "y", "width", "height"],
+      "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "width": {"type": "number"}, "height": {"type": "number"}}
+    }
+  }
+}

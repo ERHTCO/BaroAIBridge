@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "barsuk_stern_cap",
+  "name": "Barsuk stowage end cap with outer shell",
+  "source": {
+    "submarineFile": "Barsuk.sub",
+    "hullIds": [
+      "33"
+    ]
+  },
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 480,
+    "height": 256
+  },
+  "sourceOrigin": {
+    "x": -832,
+    "y": 296
+  },
+  "hulls": [
+    {
+      "id": "h33",
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "width": 448,
+        "height": 224
+      },
+      "roomName": "roomname.stowage"
+    }
+  ],
+  "structures": [
+    {
+      "id": "s22",
+      "prefab": "shella0deg",
+      "rect": {
+        "x": 46,
+        "y": 93,
+        "width": 424,
+        "height": 96
+      },
+      "flippedX": true,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s23",
+      "prefab": "shellacap0dega",
+      "rect": {
+        "x": -50,
+        "y": 85,
+        "width": 99,
+        "height": 93
+      },
+      "flippedX": true,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s26",
+      "prefab": "sshellaglasse",
+      "rect": {
+        "x": -22,
+        "y": 3,
+        "width": 45,
+        "height": 192
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.6
+    },
+    {
+      "id": "s59",
+      "prefab": "shellacap90degb",
+      "rect": {
+        "x": 447,
+        "y": 121,
+        "width": 93,
+        "height": 107
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s63",
+      "prefab": "sshella38",
+      "rect": {
+        "x": 9,
+        "y": 113,
+        "width": 110,
+        "height": 89
+      },
+      "flippedX": false,
+      "flippedY": true,
+      "scale": 0.5
+    },
+    {
+      "id": "s64",
+      "prefab": "sshella38",
+      "rect": {
+        "x": 143,
+        "y": 113,
+        "width": 110,
+        "height": 89
+      },
+      "flippedX": true,
+      "flippedY": true,
+      "scale": 0.5
+    },
+    {
+      "id": "s66",
+      "prefab": "decobarrier1",
+      "rect": {
+        "x": 23,
+        "y": 132,
+        "width": 224,
+        "height": 64
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5
+    },
+    {
+      "id": "s97",
+      "prefab": "CableHolderHorizontal2",
+      "rect": {
+        "x": 129,
+        "y": 0,
+        "width": 319,
+        "height": 28
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s130",
+      "prefab": "Metal_Wall_6",
+      "rect": {
+        "x": 17,
+        "y": 7,
+        "width": 432,
+        "height": 256
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s224",
+      "prefab": "tailfinc",
+      "rect": {
+        "x": 95,
+        "y": 115,
+        "width": 516,
+        "height": 90
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.4
+    },
+    {
+      "id": "s430",
+      "prefab": "largeverticalback",
+      "rect": {
+        "x": -39,
+        "y": 16,
+        "width": 64,
+        "height": 208
+      },
+      "flippedX": true,
+      "flippedY": false,
+      "scale": 0.6999999
+    },
+    {
+      "id": "s473",
+      "prefab": "decowire9",
+      "rect": {
+        "x": 131,
+        "y": -107,
+        "width": 128,
+        "height": 128
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5
+    },
+    {
+      "id": "s474",
+      "prefab": "decowire3",
+      "rect": {
+        "x": 206,
+        "y": 2,
+        "width": 144,
+        "height": 120
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5
+    },
+    {
+      "id": "s572",
+      "prefab": "bgpanels",
+      "rect": {
+        "x": 464,
+        "y": -28,
+        "width": 46,
+        "height": 29
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.65
+    },
+    {
+      "id": "s577",
+      "prefab": "labelsiconcargo",
+      "rect": {
+        "x": 473,
+        "y": -28,
+        "width": 64,
+        "height": 64
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.1
+    },
+    {
+      "id": "s598",
+      "prefab": "shellaboard0degb",
+      "rect": {
+        "x": 469,
+        "y": 32,
+        "width": 28,
+        "height": 34
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s634",
+      "prefab": "shellaboard0dega",
+      "rect": {
+        "x": 493,
+        "y": 17,
+        "width": 32,
+        "height": 20
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s661",
+      "prefab": "Metal_Wall_6",
+      "rect": {
+        "x": 30,
+        "y": 7,
+        "width": 130,
+        "height": 230
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0
+    },
+    {
+      "id": "s662",
+      "prefab": "decowire2",
+      "rect": {
+        "x": 78,
+        "y": 10,
+        "width": 160,
+        "height": 32
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5
+    },
+    {
+      "id": "s680",
+      "prefab": "inwallltieh2",
+      "rect": {
+        "x": -25,
+        "y": -1,
+        "width": 72,
+        "height": 16
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.4
+    },
+    {
+      "id": "s710",
+      "prefab": "CableHolderVertical",
+      "rect": {
+        "x": 166,
+        "y": -23,
+        "width": 16,
+        "height": 25
+      },
+      "flippedX": true,
+      "flippedY": false,
+      "scale": 1.0
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g145",
+      "rect": {
+        "x": 439,
+        "y": -1,
+        "width": 34,
+        "height": 208
+      },
+      "isHorizontal": true
+    }
+  ],
+  "items": [
+    {
+      "id": "i4",
+      "prefab": "coilgun",
+      "sourceRect": {
+        "x": 70,
+        "y": 177,
+        "width": 128,
+        "height": 128
+      },
+      "position": {
+        "x": 134.0,
+        "y": 113.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i79",
+      "prefab": "crateshelf",
+      "sourceRect": {
+        "x": 32,
+        "y": -25,
+        "width": 92,
+        "height": 183
+      },
+      "position": {
+        "x": 78.0,
+        "y": -116.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i110",
+      "prefab": "steelcabinet",
+      "sourceRect": {
+        "x": 250,
+        "y": -25,
+        "width": 182,
+        "height": 186
+      },
+      "position": {
+        "x": 341.0,
+        "y": -118.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i142",
+      "prefab": "doorwbuttons",
+      "sourceRect": {
+        "x": 444,
+        "y": -1,
+        "width": 24,
+        "height": 208
+      },
+      "position": {
+        "x": 456.0,
+        "y": -105.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "g145"
+      ],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i143",
+      "prefab": "motiondetector",
+      "sourceRect": {
+        "x": 445,
+        "y": -1,
+        "width": 22,
+        "height": 21
+      },
+      "position": {
+        "x": 456.0,
+        "y": -11.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i144",
+      "prefab": "orcomponent",
+      "sourceRect": {
+        "x": 448,
+        "y": 14,
+        "width": 16,
+        "height": 16
+      },
+      "position": {
+        "x": 456.0,
+        "y": 6.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i664",
+      "prefab": "rustitemdecal16",
+      "sourceRect": {
+        "x": 312,
+        "y": 108,
+        "width": 145,
+        "height": 100
+      },
+      "position": {
+        "x": 384.5,
+        "y": 58.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    }
+  ],
+  "wires": [
+    {
+      "id": "w146",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i143",
+        "connection": "state_out"
+      },
+      "to": {
+        "itemId": "i144",
+        "connection": "signal_in1"
+      },
+      "nodes": [
+        {
+          "x": 456.0,
+          "y": 6.0
+        },
+        {
+          "x": 456.0,
+          "y": -11.5
+        }
+      ]
+    },
+    {
+      "id": "w147",
+      "prefab": "bluewire",
+      "from": {
+        "itemId": "i142",
+        "connection": "set_state"
+      },
+      "to": {
+        "itemId": "i144",
+        "connection": "signal_out"
+      },
+      "nodes": [
+        {
+          "x": 456.0,
+          "y": 6.0
+        },
+        {
+          "x": 456.0,
+          "y": -9.0
+        }
+      ]
+    }
+  ],
+  "waypoints": [
+    {
+      "id": "wp307",
+      "position": {
+        "x": 55.0,
+        "y": 205.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp306",
+        "wp308"
+      ]
+    },
+    {
+      "id": "wp308",
+      "position": {
+        "x": 140.0,
+        "y": 210.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp307",
+        "wp309"
+      ]
+    },
+    {
+      "id": "wp309",
+      "position": {
+        "x": 220.0,
+        "y": 189.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp308",
+        "wp310"
+      ]
+    },
+    {
+      "id": "wp310",
+      "position": {
+        "x": 306.0,
+        "y": 181.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp309",
+        "wp311"
+      ]
+    },
+    {
+      "id": "wp311",
+      "position": {
+        "x": 408.0,
+        "y": 189.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp310",
+        "wp313"
+      ]
+    }
+  ],
+  "passagePorts": [
+    {
+      "id": "p_stern_right",
+      "kind": "door",
+      "anchor": {
+        "x": 464,
+        "y": 104
+      },
+      "normal": "right",
+      "width": 208,
+      "gapId": "g145",
+      "doorId": "i142",
+      "ladderItemId": null,
+      "whenConnected": {
+        "keepWallOn": "from",
+        "removeIds": [
+          "s59",
+          "s572",
+          "s577",
+          "s598",
+          "s634"
+        ]
+      },
+      "whenSealed": {
+        "removeIds": [],
+        "addWalls": []
+      },
+      "externalDockOnly": false
+    },
+    {
+      "id": "p_stern_left_cap",
+      "kind": "door",
+      "anchor": {
+        "x": 16,
+        "y": 104
+      },
+      "normal": "left",
+      "width": 208,
+      "gapId": null,
+      "doorId": null,
+      "ladderItemId": null,
+      "whenConnected": {
+        "keepWallOn": "from",
+        "removeIds": []
+      },
+      "whenSealed": {
+        "removeIds": [],
+        "addWalls": []
+      },
+      "externalDockOnly": false
+    }
+  ],
+  "netPorts": [
+    {
+      "id": "net_cross_right",
+      "pins": [
+        {
+          "itemId": "i4",
+          "connection": "power_in",
+          "route": [
+            {
+              "x": 134.0,
+              "y": 113.0
+            }
+          ],
+          "exit": {
+            "x": 464.0,
+            "y": 113.0
+          },
+          "sourceWireId": "w462"
+        },
+        {
+          "itemId": "i4",
+          "connection": "position_in",
+          "route": [
+            {
+              "x": 134.0,
+              "y": 113.0
+            }
+          ],
+          "exit": {
+            "x": 464.0,
+            "y": 113.0
+          },
+          "sourceWireId": "w463"
+        },
+        {
+          "itemId": "i4",
+          "connection": "trigger_in",
+          "route": [
+            {
+              "x": 134.0,
+              "y": 113.0
+            }
+          ],
+          "exit": {
+            "x": 464.0,
+            "y": 113.0
+          },
+          "sourceWireId": "w540"
+        }
+      ],
+      "sourceWires": [
+        "w462",
+        "w463",
+        "w540"
+      ]
+    }
+  ],
+  "metadata": {
+    "sourceSubmarine": "Barsuk.sub",
+    "assemblyRole": "stern",
+    "hullIds": [
+      "33"
+    ],
+    "hullStyle": "barsuk",
+    "placementZone": "stern"
+  },
+  "hullStyle": "barsuk",
+  "placementZone": "stern"
+}

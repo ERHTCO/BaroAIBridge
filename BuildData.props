@@ -1,0 +1,25 @@
+<Project>
+  <PropertyGroup>
+    <!-- 
+    IMPORTANT: Don't make use of special (ie: spaces / : ; , \ < > ?) (periods "." are good) and non-english characters in the ModName.
+     -->    
+    <ModName>BaroAIBridge</ModName>
+    <RepositoryURL></RepositoryURL>
+
+    <!--
+    Barotrauma's PluginLoader requires the plugin assembly to carry a non-empty
+    AssemblyCompany (author) and a parseable AssemblyMetadata "GameVersion".
+    The SDK derives AssemblyCompany from $(Company).
+    -->
+    <Company>BaroAIBridge</Company>
+    <Authors>BaroAIBridge</Authors>
+
+    <!-- 
+    Enables the use of Publicized assemblies in place of the standard Barotrauma assemblies, allowing access to members that were 
+    previously restricted by access modifiers. Enable only if you know what you are doing.
+     -->
+    <UsePublicizedAssemblies>false</UsePublicizedAssemblies>
+  </PropertyGroup>
+
+  <Import Project="UserBuildData.props" />
+</Project>

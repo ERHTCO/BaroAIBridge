@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "name": "Barsuk_Modular_4Room",
+  "modules": [
+    {
+      "instanceId": "reactor",
+      "module": "modules/barsuk_reactor.json",
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "instanceId": "gunnery",
+      "module": "modules/barsuk_gunnery.json"
+    },
+    {
+      "instanceId": "command",
+      "module": "modules/barsuk_command.json"
+    },
+    {
+      "instanceId": "ballast",
+      "module": "modules/barsuk_ballast.json"
+    }
+  ],
+  "connections": [
+    {
+      "fromModule": "reactor",
+      "fromPort": "p_reactor_right",
+      "toModule": "gunnery",
+      "toPort": "p_gunnery_left"
+    },
+    {
+      "fromModule": "gunnery",
+      "fromPort": "p_gunnery_right",
+      "toModule": "command",
+      "toPort": "p_command_left"
+    },
+    {
+      "fromModule": "gunnery",
+      "fromPort": "p_gunnery_bottom",
+      "toModule": "ballast",
+      "toPort": "p_ballast_top"
+    }
+  ],
+  "netConnections": [
+    {
+      "fromModule": "reactor",
+      "fromPort": "net_reactor_command_power",
+      "toModule": "command",
+      "toPort": "net_command_power_in",
+      "fromPin": "i52",
+      "toPin": "i6"
+    }
+  ]
+}

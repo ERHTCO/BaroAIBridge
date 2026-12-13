@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "remora_bow_cap",
+  "name": "Remora armored bow cap",
+  "source": {
+    "submarineFile": "Remora.sub",
+    "hullIds": [
+      "938"
+    ]
+  },
+  "bounds": {
+    "x": 0,
+    "y": 272,
+    "width": 360,
+    "height": 272
+  },
+  "sourceOrigin": {
+    "x": 1816,
+    "y": -128
+  },
+  "hulls": [
+    {
+      "id": "h938",
+      "rect": {
+        "x": 16,
+        "y": 256,
+        "width": 328,
+        "height": 240
+      },
+      "roomName": "roomname.brig"
+    }
+  ],
+  "structures": [
+    {
+      "id": "s229",
+      "prefab": "ff_x_wall",
+      "rect": {
+        "x": -184,
+        "y": 256,
+        "width": 544,
+        "height": 48
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "body": true
+    },
+    {
+      "id": "s241",
+      "prefab": "rightwall",
+      "rect": {
+        "x": 328,
+        "y": 512,
+        "width": 32,
+        "height": 512
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    },
+    {
+      "id": "s794",
+      "prefab": "opbg_jail",
+      "rect": {
+        "x": 24,
+        "y": 248,
+        "width": 320,
+        "height": 240
+      },
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 1.0,
+      "body": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g977",
+      "rect": {
+        "x": 0,
+        "y": 224,
+        "width": 34,
+        "height": 208
+      },
+      "isHorizontal": true
+    }
+  ],
+  "items": [
+    {
+      "id": "i87",
+      "prefab": "doorwbuttons",
+      "sourceRect": {
+        "x": 5,
+        "y": 224,
+        "width": 24,
+        "height": 208
+      },
+      "position": {
+        "x": 17.0,
+        "y": 120.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [
+        "g977"
+      ],
+      "componentProperties": {}
+    },
+    {
+      "id": "i208",
+      "prefab": "opdeco_prisonbed",
+      "sourceRect": {
+        "x": 60,
+        "y": 64,
+        "width": 192,
+        "height": 48
+      },
+      "position": {
+        "x": 156.0,
+        "y": 40.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i483",
+      "prefab": "vent",
+      "sourceRect": {
+        "x": 185,
+        "y": 88,
+        "width": 64,
+        "height": 64
+      },
+      "position": {
+        "x": 217.0,
+        "y": 56.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i520",
+      "prefab": "emergencylight",
+      "sourceRect": {
+        "x": 115,
+        "y": 208,
+        "width": 48,
+        "height": 16
+      },
+      "position": {
+        "x": 139.0,
+        "y": 200.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {
+        "LightComponent.IsOn": true
+      }
+    },
+    {
+      "id": "i795",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 136,
+        "y": 135,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 167.5,
+        "y": 111.0
+      },
+      "rotation": -5.699998,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1313",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 136,
+        "y": 180,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 167.5,
+        "y": 156.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1314",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 168,
+        "y": 182,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 199.5,
+        "y": 158.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.52,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1315",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 202,
+        "y": 184,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 233.5,
+        "y": 160.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1316",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 235,
+        "y": 184,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 266.5,
+        "y": 160.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1317",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 168,
+        "y": 140,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 199.5,
+        "y": 116.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1318",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 202,
+        "y": 136,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 233.5,
+        "y": 112.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1319",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 235,
+        "y": 132,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 266.5,
+        "y": 108.0
+      },
+      "rotation": 2.2999978,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1320",
+      "prefab": "banditprop12",
+      "sourceRect": {
+        "x": 268,
+        "y": 186,
+        "width": 63,
+        "height": 48
+      },
+      "position": {
+        "x": 299.5,
+        "y": 162.0
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    },
+    {
+      "id": "i1321",
+      "prefab": "rustwalldecal1",
+      "sourceRect": {
+        "x": 93,
+        "y": 232,
+        "width": 256,
+        "height": 171
+      },
+      "position": {
+        "x": 221.0,
+        "y": 146.5
+      },
+      "rotation": 0.0,
+      "flippedX": false,
+      "flippedY": false,
+      "scale": 0.5,
+      "linkedTo": [],
+      "componentProperties": {}
+    }
+  ],
+  "wires": [],
+  "waypoints": [
+    {
+      "id": "wp467",
+      "position": {
+        "x": 91.0,
+        "y": 129.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp407",
+        "wp612"
+      ]
+    },
+    {
+      "id": "wp612",
+      "position": {
+        "x": 191.0,
+        "y": 129.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp467",
+        "wp614"
+      ]
+    },
+    {
+      "id": "wp614",
+      "position": {
+        "x": 291.0,
+        "y": 129.0
+      },
+      "spawnType": "Path",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": [
+        "wp612"
+      ]
+    },
+    {
+      "id": "wp988",
+      "position": {
+        "x": 120.0,
+        "y": 96.0
+      },
+      "spawnType": "Human",
+      "ladderItemId": null,
+      "doorId": null,
+      "connections": []
+    }
+  ],
+  "passagePorts": [
+    {
+      "id": "p_left",
+      "kind": "door",
+      "anchor": {
+        "x": 16,
+        "y": 80
+      },
+      "normal": "left",
+      "width": 128,
+      "gapId": null,
+      "doorId": null,
+      "ladderItemId": null,
+      "externalDockOnly": false,
+      "whenConnected": {
+        "keepWallOn": "from",
+        "removeIds": []
+      },
+      "whenSealed": {
+        "removeIds": [],
+        "addWalls": []
+      }
+    }
+  ],
+  "netPorts": [],
+  "hullStyle": "remora",
+  "placementZone": "bow",
+  "metadata": {
+    "sourceSubmarine": "Remora.sub",
+    "assemblyRole": "bow",
+    "hullStyle": "remora",
+    "placementZone": "bow",
+    "hullIds": [
+      "938"
+    ]
+  }
+}
